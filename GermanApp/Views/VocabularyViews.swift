@@ -931,3 +931,23 @@ struct SRSFlashcardSessionSheet: View {
         }
     }
 }
+
+#Preview("Vocabulary Hub") {
+    VocabularyHubView(
+        store: LearningStore(inMemoryDefaultsOnly: true),
+        speechService: SpeechService()
+    )
+}
+
+#Preview("SRS Flashcard Session") {
+    SRSFlashcardSessionSheet(
+        store: LearningStore(inMemoryDefaultsOnly: true),
+        speechService: SpeechService()
+    )
+}
+
+#Preview("SQLite DB & Audio Guide") {
+    DatabaseAndAudioGuideSheet(
+        store: LearningStore(inMemoryDefaultsOnly: true)
+    )
+}

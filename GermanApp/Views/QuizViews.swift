@@ -862,3 +862,18 @@ struct ActiveQuizSessionView: View {
         }
     }
 }
+
+#Preview("Quiz Hub") {
+    QuizHubView(
+        store: LearningStore(inMemoryDefaultsOnly: true),
+        speechService: SpeechService()
+    )
+}
+
+#Preview("Active Quiz Session") {
+    ActiveQuizSessionView(
+        deck: SampleContent.quizDecks[0],
+        store: LearningStore(inMemoryDefaultsOnly: true),
+        speechService: SpeechService()
+    )
+}

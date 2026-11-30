@@ -711,3 +711,20 @@ struct TappedWordInspectorCard: View {
         )
     }
 }
+
+#Preview("Reading Hub") {
+    ReadingHubView(
+        store: LearningStore(inMemoryDefaultsOnly: true),
+        speechService: SpeechService()
+    )
+}
+
+#Preview("Reading Detail View") {
+    NavigationStack {
+        ReadingDetailView(
+            passage: SampleContent.readingPassages[0],
+            store: LearningStore(inMemoryDefaultsOnly: true),
+            speechService: SpeechService()
+        )
+    }
+}

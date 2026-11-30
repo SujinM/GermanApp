@@ -741,3 +741,21 @@ private struct OfflinePackRow: View {
         }
     }
 }
+
+#Preview("Home Dashboard") {
+    HomeDashboardView(
+        store: LearningStore(inMemoryDefaultsOnly: true)
+    )
+}
+
+#Preview("Welcome Onboarding") {
+    OnboardingView(
+        store: LearningStore(inMemoryDefaultsOnly: true)
+    )
+}
+
+#Preview("Learner Settings") {
+    LearnerSettingsSheet(
+        store: LearningStore(inMemoryDefaultsOnly: true)
+    )
+}

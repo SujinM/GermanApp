@@ -478,3 +478,20 @@ struct ListeningDetailView: View {
         )
     }
 }
+
+#Preview("Listening Hub") {
+    ListeningHubView(
+        store: LearningStore(inMemoryDefaultsOnly: true),
+        speechService: SpeechService()
+    )
+}
+
+#Preview("Listening Detail View") {
+    NavigationStack {
+        ListeningDetailView(
+            track: SampleContent.listeningTracks[0],
+            store: LearningStore(inMemoryDefaultsOnly: true),
+            speechService: SpeechService()
+        )
+    }
+}

@@ -1929,3 +1929,26 @@ struct CreateNewClassNoteDateSheet: View {
         }
     }
 }
+
+#Preview("Class Notes Hub") {
+    ClassNotesHubView(
+        store: LearningStore(inMemoryDefaultsOnly: true),
+        speechService: SpeechService()
+    )
+}
+
+#Preview("Today's Class Note Detail (30 Nov 2026)") {
+    NavigationStack {
+        ClassNoteDateDetailView(
+            sessionID: SampleContent.classNoteSessions[0].id,
+            store: LearningStore(inMemoryDefaultsOnly: true),
+            speechService: SpeechService()
+        )
+    }
+}
+
+#Preview("New Class Date Note Sheet") {
+    CreateNewClassNoteDateSheet(
+        store: LearningStore(inMemoryDefaultsOnly: true)
+    )
+}
