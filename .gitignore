@@ -1,0 +1,63 @@
+# =============================================================================
+# Xcode & iOS / Swift Project (.gitignore for GermanApp)
+# =============================================================================
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Xcode build outputs & DerivedData
+build/
+DerivedData/
+*.build/
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.app
+
+# Xcode user-specific settings & state
+xcuserdata/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+*.xcuserstate
+*.hmap
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.resolved
+
+# Local SQLite runtime database files (keep bundled JSON seeds, ignore runtime DBs)
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.db-shm
+*.db-wal
+
+# Downloaded AudioCache / temporary media
+AudioCache/
+*.tmp
+
+# Editor & IDE configs (VS Code, Cursor, SweetPad, SourceKit-LSP)
+.vscode/
+.sweetpad/
+buildServer.json
+*.swp
+*~

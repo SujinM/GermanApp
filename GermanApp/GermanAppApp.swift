@@ -2,31 +2,20 @@
 //  GermanAppApp.swift
 //  GermanApp
 //
-//  Created by Sujin on 30/11/26.
+//  Main entry point for KlarDeutsch (B1–B2 German learning app for iPhone 16 Pro).
 //
 
 import SwiftUI
-import SwiftData
 
 @main
 struct GermanAppApp: App {
-    var sharedModelContainer: ModelContainer = {
-        let schema = Schema([
-            Item.self,
-        ])
-        let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
-
-        do {
-            return try ModelContainer(for: schema, configurations: [modelConfiguration])
-        } catch {
-            fatalError("Could not create ModelContainer: \(error)")
-        }
-    }()
+    @StateObject private var store = LearningStore()
+    @StateObject private var speechService = SpeechService()
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(store: store, speechService: speechService)
+                .preferredColorScheme(store.preferredColorScheme)
         }
-        .modelContainer(sharedModelContainer)
     }
 }
