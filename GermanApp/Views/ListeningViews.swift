@@ -338,11 +338,13 @@ struct ListeningDetailView: View {
                         Text(segment.germanText)
                             .font(.system(size: 16 * store.comfortableReadingFontScale))
                             .foregroundStyle(.primary)
+                            .textSelection(.enabled)
 
                         if showEnglishTranslation {
                             Text(segment.englishTranslation)
                                 .font(.footnote)
                                 .foregroundStyle(.secondary)
+                                .textSelection(.enabled)
                                 .padding(.top, 2)
                         }
                     }
@@ -426,6 +428,7 @@ struct ListeningDetailView: View {
                                 RoundedRectangle(cornerRadius: 12, style: .continuous)
                                     .fill(isSelected ? (isCorrect ? Color.green.opacity(0.14) : Color.red.opacity(0.14)) : Color(.secondarySystemGroupedBackground))
                             )
+                            .contentShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                         }
                         .buttonStyle(.plain)
                     }
@@ -464,6 +467,7 @@ struct ListeningDetailView: View {
                 .frame(minHeight: 48)
                 .background(SkillCategory.listening.tintColor)
                 .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+                .contentShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
             }
             .buttonStyle(.plain)
         }

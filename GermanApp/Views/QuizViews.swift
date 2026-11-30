@@ -302,6 +302,7 @@ struct ActiveQuizSessionView: View {
                     Button("Close") {
                         dismiss()
                     }
+                    .buttonStyle(.plain)
                 }
             }
             .onAppear {
@@ -422,6 +423,7 @@ struct ActiveQuizSessionView: View {
                         RoundedRectangle(cornerRadius: 14, style: .continuous)
                             .stroke(isSelected ? optionColor(isSelected: isSelected, isRightOption: isRightOption) : Color.clear, lineWidth: 1.5)
                     )
+                    .contentShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
                 }
                 .buttonStyle(.plain)
             }
@@ -705,6 +707,7 @@ struct ActiveQuizSessionView: View {
                 .frame(minHeight: 52)
                 .background(canCheckCurrentAnswer ? currentQuestion.skill.tintColor : Color.gray.opacity(0.45))
                 .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
         }
         .buttonStyle(.plain)
         .disabled(!canCheckCurrentAnswer && !hasVerifiedCurrentQuestion)
@@ -853,6 +856,7 @@ struct ActiveQuizSessionView: View {
                     .frame(minHeight: 52)
                     .background(Color(red: 0.16, green: 0.52, blue: 0.48))
                     .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                    .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
             }
             .buttonStyle(.plain)
         }

@@ -2134,156 +2134,526 @@ enum SampleContent {
         )
     ]
 
-    // MARK: - 5. Class Notes Arranged by Date (Including Today's Note with 10_erkundungen_b2_4A.mp3)
+    // MARK: - 5. Class Notes Arranged by Date (Only Today's 30 Nov 2026 Note with 10_erkundungen_b2_4A.mp3)
 
     static let classNoteSessions: [ClassNoteSession] = [
-        // 1. TODAY'S CLASS NOTE (2026-11-30) — Erkundungen B2 Kapitel 4A
+        // TODAY'S CLASS NOTE (2026-11-30) — Was wir von anderen Kulturen lernen können (10_erkundungen_b2_4A.mp3)
         ClassNoteSession(
             id: "classnote-2026-11-30",
             dateISO: "2026-11-30",
             displayDateLabel: "Today · 30 Nov 2026",
-            courseTitle: "Erkundungen B2 · Kapitel 4A",
-            subtitle: "Hörverstehen (Track 10), Lesetext, Wortschatz & Kurzquiz",
+            courseTitle: "Was wir von anderen Kulturen lernen können",
+            subtitle: "Interview mit Gundula Gwenn Hiller · Interkulturelle Kompetenz (Kopf – Herz – Hände)",
             level: .b2,
-            teacherOrSourceTag: "Schubert-Verlag · Erkundungen B2 (4A)",
+            teacherOrSourceTag: "Erkundungen B2 · Track 10 (10_erkundungen_b2_4A.mp3)",
             listeningSection: ClassNoteListeningSection(
-                title: "Hörtext 10: Erkundungen B2 – Kapitel 4A",
+                title: "Was wir von anderen Kulturen lernen können (Interview mit Gundula Gwenn Hiller)",
                 audioFileName: "10_erkundungen_b2_4A.mp3",
-                summaryNote: "Bundled MP3 audio from your Download folder (`10_erkundungen_b2_4A.mp3`). Listen at 0.75×–1.25× speed and add or edit your German transcript and English notes below anytime.",
+                summaryNote: "Compare the complete German transcript and English translation side-by-side while playing 10_erkundungen_b2_4A.mp3.",
+                parallelTranscript: [
+                    ParallelTranscriptPair(
+                        id: "turn-1",
+                        turnNumber: 1,
+                        speakerGerman: "Moderatorin",
+                        speakerEnglish: "Moderator",
+                        germanParagraphs: [
+                            "Herzlich willkommen, liebe Zuhörerinnen und Zuhörer. Bei unserer heutigen Gesprächszeit über unseren Alltag steht das Thema „Andere Kulturen und wir“ im Mittelpunkt.",
+                            "Dazu möchte ich Gundula Gwenn Hiller begrüßen, Autorin des Buches „Was wir von anderen Kulturen lernen können“.",
+                            "Frau Hiller, Sie beschäftigen sich beruflich mit interkultureller Kompetenz und Migration. Und ich falle gleich einmal mit der Tür ins Haus: Was sind denn die wichtigsten Aspekte anderer Kulturen, von denen wir als Deutsche lernen können?"
+                        ],
+                        englishParagraphs: [
+                            "A very warm welcome to all our listeners. In today's discussion about our everyday lives, our focus is on the topic of \"Other Cultures and Us\".",
+                            "I would like to welcome Gundula Gwenn Hiller, the author of the book What We Can Learn from Other Cultures.",
+                            "Ms. Hiller, you work professionally in the fields of intercultural competence and migration. Let me get straight to the point: What are the most important aspects of other cultures that we Germans can learn from?"
+                        ]
+                    ),
+                    ParallelTranscriptPair(
+                        id: "turn-2",
+                        turnNumber: 2,
+                        speakerGerman: "Frau Hiller",
+                        speakerEnglish: "Ms. Hiller",
+                        germanParagraphs: [
+                            "Ich gehe immer erst einmal von dem aus, was wir Deutschen gut können – und was wir nicht so gut können in Bezug auf unsere Alltagsgestaltung, unsere längerfristige Lebensplanung sowie darauf, wie wir miteinander kommunizieren, wie wir unsere Beziehungen und Themen wie Gesundheit und Nachhaltigkeit gestalten.",
+                            "Aber bleiben wir zunächst bei den alltäglichen Dingen und der Frage, wie wir durch die Welt gehen.",
+                            "Was wir von anderen Kulturen lernen können, ist Gelassenheit, auch ein bisschen spontaner reagieren, den Moment genießen und generell unverkrampfter an Probleme herangehen.",
+                            "Wir könnten mit mehr Leichtigkeit in die Arbeit gehen, die mit Pflicht behafteten Dinge unseres Lebens ein bisschen mehr auf die leichte Schulter nehmen."
+                        ],
+                        englishParagraphs: [
+                            "I always start by looking at what we Germans are good at – and what we are not so good at. This includes how we organise our everyday lives, our long-term life planning, how we communicate with each other, how we manage our relationships, and how we deal with topics such as health and sustainability.",
+                            "But let's first focus on everyday things and the question of how we go through life.",
+                            "What we can learn from other cultures is being more relaxed, reacting a little more spontaneously, enjoying the present moment and generally approaching problems in a more relaxed way.",
+                            "We could approach our work with a lighter attitude and take the things in our lives that are associated with duties and responsibilities a little less seriously."
+                        ]
+                    ),
+                    ParallelTranscriptPair(
+                        id: "turn-3",
+                        turnNumber: 3,
+                        speakerGerman: "Moderatorin",
+                        speakerEnglish: "Moderator",
+                        germanParagraphs: [
+                            "Wie können wir unser Verständnis für andere Kulturen und deren Sichtweisen verbessern?"
+                        ],
+                        englishParagraphs: [
+                            "How can we improve our understanding of other cultures and their perspectives?"
+                        ]
+                    ),
+                    ParallelTranscriptPair(
+                        id: "turn-4",
+                        turnNumber: 4,
+                        speakerGerman: "Frau Hiller",
+                        speakerEnglish: "Ms. Hiller",
+                        germanParagraphs: [
+                            "Ich sage immer: Reisen bildet. Es ist einfach immer wieder bereichernd, neue Länder zu erkunden.",
+                            "Wobei ich damit keine Pauschalreisen und vorgefertigten Packages meine, bei denen alles durchorganisiert ist. Ich meine das Reisen, um andere Kulturen kennenzulernen, mit Menschen aus anderen Kulturen in Berührung zu kommen und mit ihnen Gedanken auszutauschen.",
+                            "Natürlich ist Sprachenlernen auch ein wichtiger Aspekt. Je besser ich mich in Fremdsprachen unterhalten kann, desto größer ist die Chance, mit anderen Menschen ins Gespräch zu kommen.",
+                            "Außerdem sind Auslandsaufenthalte während des Studiums wertvoll.",
+                            "Wir können aber auch in der eigenen Stadt, am eigenen Wohnort, den Kontakt mit Menschen suchen, die zugewandert sind, und zu ihren Veranstaltungen gehen.",
+                            "Studierende können zu Hause den Kontakt zu internationalen Studierenden suchen.",
+                            "Eine andere Möglichkeit wäre, auch im eigenen Arbeitsumfeld zu schauen, woher die Menschen kommen, und den Kontakt mit ihnen aufzunehmen.",
+                            "Zudem können wir interkulturelle Trainings besuchen, um mehr Verständnis für andere Kulturen, Werte und Verhaltensweisen zu bekommen."
+                        ],
+                        englishParagraphs: [
+                            "I always say: Travelling broadens your horizons. It is always enriching to explore new countries.",
+                            "However, I don't mean package holidays or pre-arranged travel packages where everything is completely organised. I mean travelling to get to know other cultures, to come into contact with people from different cultures and to exchange ideas with them.",
+                            "Of course, learning languages is also an important aspect. The better I can communicate in foreign languages, the greater the chance that I will be able to start conversations with other people.",
+                            "In addition, spending time abroad during university studies is valuable.",
+                            "However, we can also look for contact with people who have immigrated to our country in our own city or where we live and attend their events.",
+                            "Students can also seek contact with international students at their universities.",
+                            "Another possibility is to look at our own workplace, find out where our colleagues come from and establish contact with them.",
+                            "Furthermore, we can attend intercultural training courses to gain a better understanding of other cultures, values and behaviours."
+                        ]
+                    ),
+                    ParallelTranscriptPair(
+                        id: "turn-5",
+                        turnNumber: 5,
+                        speakerGerman: "Moderatorin",
+                        speakerEnglish: "Moderator",
+                        germanParagraphs: [
+                            "Inwiefern können denn die Werte und Traditionen anderer Kulturen unser Verständnis für unsere eigenen Werte und Traditionen beeinflussen?"
+                        ],
+                        englishParagraphs: [
+                            "To what extent can the values and traditions of other cultures influence our understanding of our own values and traditions?"
+                        ]
+                    ),
+                    ParallelTranscriptPair(
+                        id: "turn-6",
+                        turnNumber: 6,
+                        speakerGerman: "Frau Hiller",
+                        speakerEnglish: "Ms. Hiller",
+                        germanParagraphs: [
+                            "Die Basis dafür sind Offenheit und Neugier. Nur dann habe ich überhaupt Lust oder Motivation, mich mit anderen Werten, Verhaltensweisen oder Weltanschauungen auseinanderzusetzen.",
+                            "Es gibt ein Fachwort, das heißt Ethnozentrismus. Das bedeutet: Wenn ich davon überzeugt bin, dass meine Kultur die beste ist, dann ist da nicht so viel zu machen.",
+                            "Wenn ich aber erkenne, dass so ein Blick über den eigenen Tellerrand hinaus wertvoll sein kann und ich Interesse daran habe, meinen eigenen Horizont zu öffnen, bin ich bereit, mir andere Dinge anzuschauen und vielleicht sogar zu übernehmen."
+                        ],
+                        englishParagraphs: [
+                            "The foundation for this is openness and curiosity. Only then do I have the interest or motivation to engage with other values, behaviours or worldviews.",
+                            "There is a technical term called ethnocentrism. It means that if I am convinced that my own culture is the best, then there is not much that can be done.",
+                            "However, if I recognise that looking beyond my own perspective can be valuable and I am interested in broadening my horizons, I become willing to explore other things and perhaps even adopt some of them."
+                        ]
+                    ),
+                    ParallelTranscriptPair(
+                        id: "turn-7",
+                        turnNumber: 7,
+                        speakerGerman: "Moderatorin",
+                        speakerEnglish: "Moderator",
+                        germanParagraphs: [
+                            "Wie hilft die interkulturelle Kompetenz, mich für andere Kulturen zu öffnen?"
+                        ],
+                        englishParagraphs: [
+                            "How does intercultural competence help me become more open to other cultures?"
+                        ]
+                    ),
+                    ParallelTranscriptPair(
+                        id: "turn-8",
+                        turnNumber: 8,
+                        speakerGerman: "Frau Hiller",
+                        speakerEnglish: "Ms. Hiller",
+                        germanParagraphs: [
+                            "Interkulturelle Kompetenz findet auf drei Ebenen statt.",
+                            "Wir müssen uns eine Person vorstellen, bei der ich den Kopf, das Herz und die Arme markieren würde.",
+                            "Der Kopf steht für das Wissen über andere Kulturen und kulturelle Unterschiede.",
+                            "Das Herz ist die Haltung, dass andere Dinge auch gut und spannend sein können, also dieses Gegenstück von Ethnozentrismus.",
+                            "Die Arme, die Hände repräsentieren die Handlungsebene, die interkulturelle Handlungskompetenz.",
+                            "Das fängt an bei Sprachkenntnissen und geht über in kommunikative Fähigkeiten.",
+                            "Wenn zwei Personen, die nicht dieselbe Sprache sprechen, sich trotzdem irgendwie verständigen und eine gute Beziehung herstellen können – das ist die Kompetenz, die wir unter interkultureller Handlungskompetenz zusammenfassen."
+                        ],
+                        englishParagraphs: [
+                            "Intercultural competence takes place on three different levels.",
+                            "We should imagine a person whose head, heart and hands I would identify.",
+                            "The head represents knowledge about other cultures and cultural differences.",
+                            "The heart represents the attitude that other ways of doing things can also be good and interesting. In other words, it is the opposite of ethnocentrism.",
+                            "The arms and hands represent the action level, which is intercultural action competence.",
+                            "This starts with language skills and extends to communication abilities.",
+                            "If two people who do not speak the same language can still somehow communicate with each other and establish a good relationship, that is the ability we describe as intercultural action competence."
+                        ]
+                    ),
+                    ParallelTranscriptPair(
+                        id: "turn-9",
+                        turnNumber: 9,
+                        speakerGerman: "Moderatorin",
+                        speakerEnglish: "Moderator",
+                        germanParagraphs: [
+                            "Wie vermeiden wir eigentlich, in stereotype Denkmuster zu verfallen, wenn wir uns mit anderen Kulturen auseinandersetzen?"
+                        ],
+                        englishParagraphs: [
+                            "How can we actually avoid falling into stereotypical ways of thinking when dealing with other cultures?"
+                        ]
+                    ),
+                    ParallelTranscriptPair(
+                        id: "turn-10",
+                        turnNumber: 10,
+                        speakerGerman: "Frau Hiller",
+                        speakerEnglish: "Ms. Hiller",
+                        germanParagraphs: [
+                            "Das lässt sich nicht vermeiden. Unser Gehirn ist so strukturiert, dass wir kognitive Referenzpunkte brauchen, um die Welt zu verstehen und einzuordnen.",
+                            "Aber wichtig ist es, sich der Stereotypen bewusst zu sein.",
+                            "Nur wenn ich mir bewusst bin, dass ich Klischeevorstellungen habe und die auch ab und zu hinterfrage, dann bin ich bereit, die vorhandenen Vorstellungen über andere Kulturen zu erweitern oder zu differenzieren."
+                        ],
+                        englishParagraphs: [
+                            "That cannot be completely avoided. Our brains are structured in such a way that we need cognitive reference points to understand and categorise the world around us.",
+                            "However, it is important to be aware of stereotypes.",
+                            "Only when I recognise that I have stereotypical ideas and occasionally question them am I willing to expand or differentiate my existing perceptions of other cultures."
+                        ]
+                    ),
+                    ParallelTranscriptPair(
+                        id: "turn-11",
+                        turnNumber: 11,
+                        speakerGerman: "Moderatorin",
+                        speakerEnglish: "Moderator",
+                        germanParagraphs: [
+                            "Können wir irgendwie sicherstellen, dass wir die kulturelle Identität anderer nicht verletzen?"
+                        ],
+                        englishParagraphs: [
+                            "Can we somehow ensure that we do not offend the cultural identity of others?"
+                        ]
+                    ),
+                    ParallelTranscriptPair(
+                        id: "turn-12",
+                        turnNumber: 12,
+                        speakerGerman: "Frau Hiller",
+                        speakerEnglish: "Ms. Hiller",
+                        germanParagraphs: [
+                            "Das können wir nicht sicherstellen.",
+                            "Es gibt Situationen, in denen ich nicht von meinen Prinzipien abweichen kann oder möchte. Wenn sie zu sehr mit meinem eigenen Wertesystem kollidieren, kann ich noch so sehr kulturell kompetent sein, ich kann über meine eigenen Bedürfnisse trotzdem nicht komplett hinweggehen.",
+                            "Es ist alles sehr, sehr komplex. Es kommt auch immer auf den Kontext an und die Hierarchie zwischen den handelnden Personen.",
+                            "Wir können uns also nicht immer komplett auf andere einstellen, aber wenn beide Seiten ein Stück aufeinander zugehen und auch Transparenz herrscht, macht das einen Unterschied."
+                        ],
+                        englishParagraphs: [
+                            "We cannot guarantee that.",
+                            "There are situations in which I cannot or do not want to compromise on my principles. If these principles conflict too strongly with my own value system, then no matter how culturally competent I am, I still cannot completely disregard my own needs.",
+                            "Everything is very, very complex. It also always depends on the context and the hierarchy between the people involved.",
+                            "Therefore, we cannot always adapt ourselves completely to others. However, if both sides make an effort to move towards each other and there is also transparency, it makes a difference."
+                        ]
+                    )
+                ],
+                studyGuide: ClassNoteStudyGuide(
+                    summaryTitle: "1. English Summary of the Interview",
+                    summaryPoints: [
+                        "1. Gelassenheit – Being more relaxed and patient.",
+                        "2. Spontaneität – Reacting more spontaneously.",
+                        "3. Den Moment genießen – Enjoying the present moment.",
+                        "4. Probleme unverkrampfter angehen – Approaching problems in a more relaxed way.",
+                        "5. Mehr Leichtigkeit im Alltag – Bringing more lightness into everyday life."
+                    ],
+                    summaryConclusion: "Gundula Hiller also recommends travelling, learning foreign languages, meeting people from other cultures, participating in international events, and attending intercultural training. Her main message is that we should be open-minded, curious, and willing to learn from others.",
+                    keyExpressions: [
+                        ClassNoteExpressionNote(
+                            germanExpression: "Mit der Tür ins Haus fallen",
+                            englishMeaning: "To get straight to the point without introducing the topic",
+                            exampleGerman: "Ich falle gleich mit der Tür ins Haus.",
+                            exampleEnglish: "I'll get straight to the point."
+                        ),
+                        ClassNoteExpressionNote(
+                            germanExpression: "Reisen bildet",
+                            englishMeaning: "Travelling broadens your horizons / educates",
+                            exampleGerman: "Ich sage immer: Reisen bildet.",
+                            exampleEnglish: "I always say: Travelling broadens your horizons."
+                        ),
+                        ClassNoteExpressionNote(
+                            germanExpression: "Mit etwas in Berührung kommen",
+                            englishMeaning: "To come into contact with something",
+                            exampleGerman: "Durch Reisen komme ich mit anderen Kulturen in Berührung.",
+                            exampleEnglish: "Through travelling, I come into contact with other cultures."
+                        ),
+                        ClassNoteExpressionNote(
+                            germanExpression: "Den eigenen Horizont erweitern / öffnen",
+                            englishMeaning: "To broaden one's horizons",
+                            exampleGerman: "Reisen hilft mir, meinen Horizont zu erweitern.",
+                            exampleEnglish: "Travelling helps me broaden my horizons."
+                        ),
+                        ClassNoteExpressionNote(
+                            germanExpression: "Über den eigenen Tellerrand hinausschauen",
+                            englishMeaning: "To look beyond one's own perspective",
+                            exampleGerman: "Wir sollten über unseren eigenen Tellerrand hinausschauen.",
+                            exampleEnglish: "We should look beyond our own perspective."
+                        ),
+                        ClassNoteExpressionNote(
+                            germanExpression: "Auf die leichte Schulter nehmen",
+                            englishMeaning: "To take something lightly / less seriously",
+                            exampleGerman: "Wir könnten Pflichten ein bisschen mehr auf die leichte Schulter nehmen.",
+                            exampleEnglish: "We could take duties a little less seriously."
+                        ),
+                        ClassNoteExpressionNote(
+                            germanExpression: "Aufeinander zugehen",
+                            englishMeaning: "To approach each other / make an effort to understand each other",
+                            exampleGerman: "Beide Kulturen müssen aufeinander zugehen.",
+                            exampleEnglish: "Both cultures must make an effort to understand each other."
+                        ),
+                        ClassNoteExpressionNote(
+                            germanExpression: "Von Prinzipien abweichen",
+                            englishMeaning: "To compromise on / deviate from one's principles",
+                            exampleGerman: "Es gibt Situationen, in denen ich nicht von meinen Prinzipien abweichen möchte.",
+                            exampleEnglish: "There are situations in which I do not want to compromise on my principles."
+                        ),
+                        ClassNoteExpressionNote(
+                            germanExpression: "Sich mit etwas auseinandersetzen",
+                            englishMeaning: "To engage / grapple thoroughly with something",
+                            exampleGerman: "Wir setzen uns mit anderen Werten und Weltanschauungen auseinander.",
+                            exampleEnglish: "We engage with other values and worldviews."
+                        ),
+                        ClassNoteExpressionNote(
+                            germanExpression: "Klischeevorstellungen hinterfragen",
+                            englishMeaning: "To question stereotypical assumptions",
+                            exampleGerman: "Man sollte seine eigenen Klischeevorstellungen ab und zu hinterfragen.",
+                            exampleEnglish: "One should question one's own stereotypical assumptions from time to time."
+                        )
+                    ],
+                    competenceLevels: [
+                        InterculturalCompetenceLevel(
+                            emoji: "🧠",
+                            symbolTitle: "1. Kopf – Knowledge (Wissen)",
+                            descriptionEnglish: "Understanding other cultures, traditions, and cultural differences.",
+                            exampleEnglish: "Example: Knowing about German and Indian traditions."
+                        ),
+                        InterculturalCompetenceLevel(
+                            emoji: "❤️",
+                            symbolTitle: "2. Herz – Attitude (Haltung)",
+                            descriptionEnglish: "Being open-minded, curious, and respectful towards other cultures (the opposite of ethnocentrism).",
+                            exampleEnglish: "Example: Accepting that other ways of living can also be good."
+                        ),
+                        InterculturalCompetenceLevel(
+                            emoji: "🤝",
+                            symbolTitle: "3. Hände – Action (Handlungskompetenz)",
+                            descriptionEnglish: "Communicating and building relationships despite cultural or language differences.",
+                            exampleEnglish: "Example: Finding a way to communicate with a German colleague even when your German is not perfect."
+                        )
+                    ],
+                    speakingQuestions: [
+                        B2SpeakingQAItem(
+                            id: "b2-speak-1",
+                            questionGerman: "Frage 1: Was können Deutsche von anderen Kulturen lernen?",
+                            answerGerman: "Deutsche können von anderen Kulturen lernen, gelassener und spontaner zu sein. Außerdem könnten sie versuchen, den Moment mehr zu genießen und Probleme entspannter anzugehen.",
+                            answerEnglish: "Germans can learn to be more relaxed and spontaneous. They could also try to enjoy the present moment and approach problems more calmly."
+                        ),
+                        B2SpeakingQAItem(
+                            id: "b2-speak-2",
+                            questionGerman: "Frage 2: Wie kann man andere Kulturen besser kennenlernen?",
+                            answerGerman: "Man kann andere Kulturen durch Reisen, Sprachenlernen und persönliche Kontakte kennenlernen. Außerdem kann man internationale Veranstaltungen besuchen und sich mit Menschen aus anderen Ländern austauschen.",
+                            answerEnglish: "One can get to know other cultures through travelling, language learning, and personal contacts, as well as attending international events and exchanging ideas."
+                        ),
+                        B2SpeakingQAItem(
+                            id: "b2-speak-3",
+                            questionGerman: "Frage 3: Was bedeutet Ethnozentrismus?",
+                            answerGerman: "Ethnozentrismus bedeutet, dass man die eigene Kultur für besser als andere Kulturen hält. Meiner Meinung nach sollte man offen für andere Kulturen sein und verschiedene Perspektiven akzeptieren.",
+                            answerEnglish: "Ethnocentrism means considering one's own culture better than other cultures. In my opinion, one should be open to other cultures and accept different perspectives."
+                        ),
+                        B2SpeakingQAItem(
+                            id: "b2-speak-4",
+                            questionGerman: "Frage 4: Wie kann man Stereotype vermeiden?",
+                            answerGerman: "Man sollte sich bewusst sein, dass man bestimmte Vorurteile oder Klischeevorstellungen hat. Außerdem sollte man diese Vorstellungen regelmäßig hinterfragen und nicht alle Menschen einer Kultur gleich beurteilen.",
+                            answerEnglish: "One should be aware of having certain prejudices or clichés, question them regularly, and not judge all people from a culture the same way."
+                        ),
+                        B2SpeakingQAItem(
+                            id: "b2-speak-5",
+                            questionGerman: "Frage 5: Was bedeutet interkulturelle Kompetenz?",
+                            answerGerman: "Interkulturelle Kompetenz bedeutet, dass man andere Kulturen versteht, respektiert und mit Menschen aus unterschiedlichen Kulturen erfolgreich kommunizieren kann (Kopf – Herz – Hände).",
+                            answerEnglish: "Intercultural competence means understanding and respecting other cultures and communicating successfully with people from different cultures (Head – Heart – Hands)."
+                        )
+                    ]
+                ),
                 userTranscriptGerman: "",
                 userTranslationEnglish: "",
                 comprehensionQuestions: [
                     ListeningQuestion(
                         id: "cn-10-q1",
                         kind: .mainIdea,
-                        prompt: "Worüber sprechen die Personen in dieser Aufnahme hauptsächlich? (Main topic check after listening to Track 10)",
+                        prompt: "Was können Deutsche laut Gundula Gwenn Hiller vor allem von anderen Kulturen lernen?",
                         sentenceWithBlank: nil,
                         options: [
-                            "Über Erfahrungen, Meinungen und praktische Herausforderungen im Alltag / Beruf (Kapitel 4A)",
-                            "Über eine Flugbuchung am Schalter in Frankfurt",
-                            "Über eine dringende Reparatur in einer Autowerkstatt"
+                            "Gelassenheit, Spontaneität, den Moment zu genießen und unverkrampfter an Probleme heranzugehen",
+                            "Noch detailliertere langfristige Lebenspläne und strengere Regeln aufzustellen",
+                            "Ausschließlich Pauschalreisen zu buchen, bei denen alles durchorganisiert ist"
                         ],
-                        correctAnswer: "Über Erfahrungen, Meinungen und praktische Herausforderungen im Alltag / Beruf (Kapitel 4A)",
-                        explanation: "Track 10 introduces the central listening topic of Erkundungen B2."
+                        correctAnswer: "Gelassenheit, Spontaneität, den Moment zu genießen und unverkrampfter an Probleme heranzugehen",
+                        explanation: "Frau Hiller betont Gelassenheit, spontaner reagieren, den Moment genießen, unverkrampfter an Probleme herangehen und mehr Leichtigkeit im Alltag."
                     ),
                     ListeningQuestion(
                         id: "cn-10-q2",
+                        kind: .detailChoice,
+                        prompt: "Wofür stehen „Kopf – Herz – Hände“ beim Modell der interkulturellen Kompetenz?",
+                        sentenceWithBlank: nil,
+                        options: [
+                            "Kopf = Wissen über Kulturen, Herz = offene Haltung, Hände = interkulturelle Handlungskompetenz",
+                            "Kopf = Grammatik, Herz = Sport, Hände = Handwerk",
+                            "Kopf = Ethnozentrismus, Herz = Stereotype, Hände = Pauschalreisen"
+                        ],
+                        correctAnswer: "Kopf = Wissen über Kulturen, Herz = offene Haltung, Hände = interkulturelle Handlungskompetenz",
+                        explanation: "Der Kopf steht für das Wissen, das Herz für die offene Haltung (Gegenstück zu Ethnozentrismus) und die Hände/Arme für die Handlungsebene."
+                    ),
+                    ListeningQuestion(
+                        id: "cn-10-q3",
                         kind: .fillInBlank,
-                        prompt: "Wähle das passende B2-Verb für eine begründete Stellungnahme im Unterricht:",
-                        sentenceWithBlank: "Meiner Ansicht nach sollte man beide Argumente sorgfältig ______.",
-                        options: ["abwägen", "umbuchen", "verlaufen", "abstellen"],
-                        correctAnswer: "abwägen",
-                        explanation: "'Argumente gegeneinander abwägen' (to weigh arguments against each other) is a core B2 discussion expression."
+                        prompt: "Ergänze die Redewendung aus dem Interview („To look beyond one's own perspective“):",
+                        sentenceWithBlank: "Wenn ich erkenne, dass so ein Blick über den eigenen ______ hinaus wertvoll sein kann…",
+                        options: ["Tellerrand", "Schreibtisch", "Horizont", "Feierabend"],
+                        correctAnswer: "Tellerrand",
+                        explanation: "„Über den eigenen Tellerrand hinausschauen“ bedeutet, offen über die eigene gewohnte Perspektive hinauszublicken."
                     )
                 ]
             ),
             readingPassage: ReadingPassage(
                 id: "cn-read-2026-11-30",
-                titleGerman: "Kapitel 4A Begleittext: Medien, Kommunikation und gesellschaftlicher Wandel",
-                titleEnglish: "Chapter 4A Companion Reading: Media, Communication, and Social Change",
+                titleGerman: "Was wir von anderen Kulturen lernen können (Lesefassung & Analyse)",
+                titleEnglish: "What We Can Learn from Other Cultures (Reading & Analysis)",
                 level: .b2,
                 format: .article,
-                topic: "Erkundungen B2 · Kapitel 4A",
-                estimatedMinutes: 4,
-                summaryEnglish: "Class reading note summarizing how digital communication reshapes attention spans, reading habits, and interpersonal dialogue.",
+                topic: "Interkulturelle Kompetenz · Kapitel 4A",
+                estimatedMinutes: 6,
+                summaryEnglish: "Key excerpts from the interview with author Gundula Gwenn Hiller with tap-to-inspect vocabulary and grammar.",
                 paragraphs: [
                     ReadingParagraph(
                         id: "cn-p1",
-                        speaker: nil,
-                        germanText: "Im Unterricht haben wir heute besprochen, wie stark digitale Medien unseren Alltag prägen. Während Informationen heute jederzeit abrufbar sind, fällt es vielen Menschen schwerer, sich über längere Zeit hinweg auf einen anspruchsvollen Text zu konzentrieren.",
-                        englishTranslation: "In class today we discussed how strongly digital media shape our everyday lives. While information is now available at any time, many people find it harder to concentrate on a demanding text over an extended period."
+                        speaker: "Moderatorin",
+                        germanText: "Frau Hiller, Sie beschäftigen sich beruflich mit interkultureller Kompetenz und Migration. Und ich falle gleich einmal mit der Tür ins Haus: Was sind denn die wichtigsten Aspekte anderer Kulturen, von denen wir als Deutsche lernen können?",
+                        englishTranslation: "Ms. Hiller, you work professionally in the fields of intercultural competence and migration. Let me get straight to the point: What are the most important aspects of other cultures that we Germans can learn from?"
                     ),
                     ReadingParagraph(
                         id: "cn-p2",
-                        speaker: nil,
-                        germanText: "Dennoch bietet die Vernetzung enorme Vorteile: Fachwissen lässt sich schneller austauschen, und internationale Arbeitsgruppen können ohne großen Reiseaufwand zusammenarbeiten. Entscheidend ist ein bewusster Umgang mit der eigenen Aufmerksamkeit.",
-                        englishTranslation: "Nevertheless, connectivity offers enormous advantages: specialist knowledge can be exchanged faster, and international working groups can collaborate without major travel effort. What matters most is handling one's own attention mindfully."
+                        speaker: "Frau Hiller",
+                        germanText: "Was wir von anderen Kulturen lernen können, ist Gelassenheit, auch ein bisschen spontaner reagieren, den Moment genießen und generell unverkrampfter an Probleme herangehen. Wir könnten mit mehr Leichtigkeit in die Arbeit gehen, die mit Pflicht behafteten Dinge unseres Lebens ein bisschen mehr auf die leichte Schulter nehmen.",
+                        englishTranslation: "What we can learn from other cultures is being more relaxed, reacting a little more spontaneously, enjoying the present moment and generally approaching problems in a more relaxed way. We could approach our work with a lighter attitude and take the things in our lives that are associated with duties and responsibilities a little less seriously."
+                    ),
+                    ReadingParagraph(
+                        id: "cn-p3",
+                        speaker: "Frau Hiller",
+                        germanText: "Die Basis dafür sind Offenheit und Neugier. Es gibt ein Fachwort, das heißt Ethnozentrismus. Das bedeutet: Wenn ich davon überzeugt bin, dass meine Kultur die beste ist, dann ist da nicht so viel zu machen. Wenn ich aber erkenne, dass so ein Blick über den eigenen Tellerrand hinaus wertvoll sein kann und ich Interesse daran habe, meinen eigenen Horizont zu öffnen, bin ich bereit, mir andere Dinge anzuschauen.",
+                        englishTranslation: "The foundation for this is openness and curiosity. There is a technical term called ethnocentrism. It means that if I am convinced that my own culture is the best, then there is not much that can be done. However, if I recognise that looking beyond my own perspective can be valuable and I am interested in broadening my horizons, I become willing to explore other things."
+                    ),
+                    ReadingParagraph(
+                        id: "cn-p4",
+                        speaker: "Frau Hiller",
+                        germanText: "Interkulturelle Kompetenz findet auf drei Ebenen statt: Der Kopf steht für das Wissen über andere Kulturen. Das Herz ist die Haltung, dass andere Dinge auch gut und spannend sein können. Die Arme und Hände repräsentieren die interkulturelle Handlungskompetenz. Wenn beide Seiten ein Stück aufeinander zugehen und auch Transparenz herrscht, macht das einen Unterschied.",
+                        englishTranslation: "Intercultural competence takes place on three levels: The head represents knowledge about other cultures. The heart is the attitude that other ways can also be good and exciting. The arms and hands represent intercultural action competence. If both sides make an effort to move towards each other and there is transparency, it makes a difference."
                     )
                 ],
                 glossary: [
-                    "prägen": WordGlossaryEntry(
-                        normalizedKey: "prägen",
-                        surfaceWord: "prägen",
-                        lemma: "prägen",
-                        partOfSpeech: "Verb",
-                        englishMeaning: "to shape, characterize, leave a mark on",
-                        article: nil,
-                        pluralForm: nil,
-                        verbForms: "prägt · prägte · hat geprägt",
-                        exampleGerman: "Neue Technologien prägen unsere heutige Arbeitswelt.",
-                        exampleEnglish: "New technologies shape our modern working world."
-                    ),
-                    "abrufbar": WordGlossaryEntry(
-                        normalizedKey: "abrufbar",
-                        surfaceWord: "abrufbar",
-                        lemma: "abrufbar",
-                        partOfSpeech: "Adjective",
-                        englishMeaning: "accessible, available on demand, retrievable",
-                        article: nil,
-                        pluralForm: nil,
-                        verbForms: nil,
-                        exampleGerman: "Alle Unterrichtsmaterialien sind jederzeit online abrufbar.",
-                        exampleEnglish: "All class materials are available online at any time."
-                    ),
-                    "anspruchsvollen": WordGlossaryEntry(
-                        normalizedKey: "anspruchsvollen",
-                        surfaceWord: "anspruchsvollen",
-                        lemma: "anspruchsvoll",
-                        partOfSpeech: "Adjective",
-                        englishMeaning: "demanding, challenging, sophisticated",
-                        article: nil,
-                        pluralForm: nil,
-                        verbForms: nil,
-                        exampleGerman: "Das ist ein sprachlich sehr anspruchsvoller Artikel.",
-                        exampleEnglish: "That is a linguistically very demanding article."
-                    ),
-                    "reiseaufwand": WordGlossaryEntry(
-                        normalizedKey: "reiseaufwand",
-                        surfaceWord: "Reiseaufwand",
-                        lemma: "der Reiseaufwand",
+                    "gelassenheit": WordGlossaryEntry(
+                        normalizedKey: "gelassenheit",
+                        surfaceWord: "Gelassenheit",
+                        lemma: "die Gelassenheit",
                         partOfSpeech: "Noun",
-                        englishMeaning: "travel effort, travel expense/time",
+                        englishMeaning: "calmness, composure, serenity",
+                        article: "die",
+                        pluralForm: "no plural",
+                        verbForms: nil,
+                        exampleGerman: "In stressigen Situationen bewahrt sie immer eine beeindruckende Gelassenheit.",
+                        exampleEnglish: "In stressful situations she always maintains impressive composure."
+                    ),
+                    "leichtigkeit": WordGlossaryEntry(
+                        normalizedKey: "leichtigkeit",
+                        surfaceWord: "Leichtigkeit",
+                        lemma: "die Leichtigkeit",
+                        partOfSpeech: "Noun",
+                        englishMeaning: "lightness, ease, effortlessness",
+                        article: "die",
+                        pluralForm: "no plural",
+                        verbForms: nil,
+                        exampleGerman: "Wir könnten mit mehr Leichtigkeit in die Arbeit gehen.",
+                        exampleEnglish: "We could approach our work with a lighter attitude."
+                    ),
+                    "ethnozentrismus": WordGlossaryEntry(
+                        normalizedKey: "ethnozentrismus",
+                        surfaceWord: "Ethnozentrismus",
+                        lemma: "der Ethnozentrismus",
+                        partOfSpeech: "Noun",
+                        englishMeaning: "ethnocentrism (believing one's own culture is superior)",
                         article: "der",
                         pluralForm: "no plural",
                         verbForms: nil,
-                        exampleGerman: "Durch Videokonferenzen hat sich unser Reiseaufwand halbiert.",
-                        exampleEnglish: "Through video conferences our travel effort has been cut in half."
+                        exampleGerman: "Das Herz steht für eine offene Haltung als Gegenstück von Ethnozentrismus.",
+                        exampleEnglish: "The heart stands for an open attitude as the counterpart to ethnocentrism."
                     ),
-                    "aufmerksamkeit": WordGlossaryEntry(
-                        normalizedKey: "aufmerksamkeit",
-                        surfaceWord: "Aufmerksamkeit",
-                        lemma: "die Aufmerksamkeit",
-                        partOfSpeech: "Noun",
-                        englishMeaning: "attention, mindfulness, attentiveness",
-                        article: "die",
-                        pluralForm: "die Aufmerksamkeiten",
+                    "tellerrand": WordGlossaryEntry(
+                        normalizedKey: "tellerrand",
+                        surfaceWord: "Tellerrand",
+                        lemma: "der Tellerrand",
+                        partOfSpeech: "Noun (Idiom)",
+                        englishMeaning: "edge of the plate (idiom: über den Tellerrand schauen = look beyond one's own perspective)",
+                        article: "der",
+                        pluralForm: "die Tellerränder",
                         verbForms: nil,
-                        exampleGerman: "Ich danke Ihnen herzlich für Ihre Aufmerksamkeit.",
-                        exampleEnglish: "I thank you sincerely for your attention."
+                        exampleGerman: "Ein Blick über den eigenen Tellerrand hinaus ist immer bereichernd.",
+                        exampleEnglish: "Looking beyond one's own perspective is always enriching."
+                    ),
+                    "horizont": WordGlossaryEntry(
+                        normalizedKey: "horizont",
+                        surfaceWord: "Horizont",
+                        lemma: "der Horizont",
+                        partOfSpeech: "Noun",
+                        englishMeaning: "horizon, scope of outlook",
+                        article: "der",
+                        pluralForm: "die Horizonte",
+                        verbForms: nil,
+                        exampleGerman: "Reisen hilft mir, meinen eigenen Horizont zu erweitern.",
+                        exampleEnglish: "Travelling helps me broaden my own horizons."
+                    ),
+                    "haltung": WordGlossaryEntry(
+                        normalizedKey: "haltung",
+                        surfaceWord: "Haltung",
+                        lemma: "die Haltung",
+                        partOfSpeech: "Noun",
+                        englishMeaning: "attitude, mindset, posture",
+                        article: "die",
+                        pluralForm: "die Haltungen",
+                        verbForms: nil,
+                        exampleGerman: "Eine offene Haltung erleichtert die Verständigung.",
+                        exampleEnglish: "An open attitude makes understanding easier."
+                    ),
+                    "handlungskompetenz": WordGlossaryEntry(
+                        normalizedKey: "handlungskompetenz",
+                        surfaceWord: "Handlungskompetenz",
+                        lemma: "die Handlungskompetenz",
+                        partOfSpeech: "Noun",
+                        englishMeaning: "action competence, ability to act effectively",
+                        article: "die",
+                        pluralForm: "die Handlungskompetenzen",
+                        verbForms: nil,
+                        exampleGerman: "Die Hände repräsentieren die interkulturelle Handlungskompetenz.",
+                        exampleEnglish: "The hands represent intercultural action competence."
                     )
                 ],
                 questions: [
                     ReadingComprehensionQuestion(
                         id: "cn-rq1",
-                        prompt: "What challenge of constant digital information availability is mentioned in paragraph 1?",
+                        prompt: "Why does Frau Hiller say stereotypes cannot be completely avoided?",
                         options: [
-                            "Many people find it harder to focus on a demanding text for a long period",
-                            "Printed books are no longer sold in German bookstores",
-                            "Universities banned digital libraries"
+                            "Because our brain needs cognitive reference points ('kognitive Referenzpunkte') to categorize the world",
+                            "Because learning foreign languages reinforces stereotypes",
+                            "Because stereotypes are taught in intercultural training courses"
                         ],
                         correctIndex: 0,
-                        explanation: "Paragraph 1 notes: 'fällt es vielen Menschen schwerer, sich über längere Zeit hinweg auf einen anspruchsvollen Text zu konzentrieren'."
+                        explanation: "Frau Hiller explains: 'Unser Gehirn ist so strukturiert, dass wir kognitive Referenzpunkte brauchen, um die Welt zu verstehen und einzuordnen.' What matters is questioning them ('hinterfragen')."
                     ),
                     ReadingComprehensionQuestion(
                         id: "cn-rq2",
-                        prompt: "What conclusion does the second paragraph draw?",
+                        prompt: "What makes the decisive difference when two cultures have conflicting principles or value systems?",
                         options: [
-                            "Mindful handling of one's own attention ('ein bewusster Umgang mit der eigenen Aufmerksamkeit') is crucial",
-                            "International teams should avoid online collaboration",
-                            "Travel expenses have doubled due to digital media"
+                            "When both sides move a step towards each other ('aufeinander zugehen') and maintain transparency",
+                            "When one side completely abandons its own needs ('über die eigenen Bedürfnisse hinweggehen')",
+                            "When people avoid all contact at work"
                         ],
                         correctIndex: 0,
-                        explanation: "The final sentence emphasizes 'Entscheidend ist ein bewusster Umgang mit der eigenen Aufmerksamkeit'."
+                        explanation: "In the final turn, she concludes: 'wenn beide Seiten ein Stück aufeinander zugehen und auch Transparenz herrscht, macht das einen Unterschied.'"
                     )
                 ],
                 sourceStatus: .bundledOffline
@@ -2291,263 +2661,441 @@ enum SampleContent {
             quizQuestions: [
                 QuizQuestion(
                     id: "cn-quiz-1",
-                    skill: .grammar,
+                    skill: .vocabulary,
                     level: .b2,
                     type: .multipleChoice,
-                    prompt: "Wähle die richtige B2-Passiversatzform mit 'sich lassen': „Fachwissen kann schneller ausgetauscht werden.“",
-                    contextGerman: "Fachwissen ______ schneller austauschen.",
-                    options: ["lässt sich", "wird sich", "hat sich", "macht sich"],
-                    correctOption: "lässt sich",
+                    prompt: "Welche Redewendung bedeutet „ohne lange Einleitung direkt zum Thema kommen“ (to get straight to the point)?",
+                    contextGerman: "„Und ich falle gleich einmal ______: Was sind die wichtigsten Aspekte anderer Kulturen?“",
+                    options: [
+                        "mit der Tür ins Haus",
+                        "über den eigenen Tellerrand",
+                        "auf die leichte Schulter",
+                        "aus allen Wolken"
+                    ],
+                    correctOption: "mit der Tür ins Haus",
                     optionExplanations: [
-                        "lässt sich": "Correct! 'etwas lässt sich + Infinitiv' is a high-frequency B2 alternative to the passive with 'können' (can be exchanged).",
-                        "wird sich": "Incorrect: 'wird' forms the standard passive with Partizip II ('wird ausgetauscht'), not with an infinitive and 'sich'.",
-                        "hat sich": "Incorrect: 'hat sich' requires Partizip II for past tense.",
-                        "macht sich": "Incorrect: 'macht sich' does not form a passive replacement."
+                        "mit der Tür ins Haus": "Correct! 'Mit der Tür ins Haus fallen' means to get straight to the point without a long introduction.",
+                        "über den eigenen Tellerrand": "Incorrect: 'Über den eigenen Tellerrand hinausschauen' means to look beyond one's own perspective.",
+                        "auf die leichte Schulter": "Incorrect: 'Etwas auf die leichte Schulter nehmen' means to take something lightly.",
+                        "aus allen Wolken": "Incorrect: 'Aus allen Wolken fallen' means to be completely shocked/surprised."
                     ],
                     matchingPairs: [],
                     scrambledTokens: [],
                     correctOrderedSentence: "",
-                    generalExplanation: "In Erkundungen B2, 'sich lassen + Infinitiv' and 'sein + Adjektiv auf -bar' (e.g., abrufbar sein) are key passive alternatives.",
-                    grammarRuleTag: "Passiversatzformen (sich lassen / -bar)"
+                    generalExplanation: "The moderator opens the interview with 'Und ich falle gleich einmal mit der Tür ins Haus'.",
+                    grammarRuleTag: "Redewendungen · Kapitel 4A"
                 ),
                 QuizQuestion(
                     id: "cn-quiz-2",
                     skill: .vocabulary,
                     level: .b2,
                     type: .matching,
-                    prompt: "Ordne den Wortschatz aus der heutigen Stunde (Erkundungen B2 · 4A) den englischen Bedeutungen zu:",
+                    prompt: "Ordne die Ausdrücke aus dem Interview ihren englischen Bedeutungen zu:",
                     contextGerman: nil,
                     options: [],
                     correctOption: "",
                     optionExplanations: [:],
                     matchingPairs: [
-                        MatchingPair(german: "abrufbar", english: "available on demand"),
-                        MatchingPair(german: "anspruchsvoll", english: "demanding / challenging"),
-                        MatchingPair(german: "prägen", english: "to shape / characterize"),
-                        MatchingPair(german: "abwägen", english: "to weigh / balance (arguments)")
+                        MatchingPair(german: "über den Tellerrand schauen", english: "to look beyond one's perspective"),
+                        MatchingPair(german: "auf die leichte Schulter nehmen", english: "to take something lightly"),
+                        MatchingPair(german: "aufeinander zugehen", english: "to make an effort to understand each other"),
+                        MatchingPair(german: "Klischees hinterfragen", english: "to question stereotypical assumptions")
                     ],
                     scrambledTokens: [],
                     correctOrderedSentence: "",
-                    generalExplanation: "Adjectives ending in '-bar' (abrufbar, machbar, lösbar) express that something can be done.",
-                    grammarRuleTag: "Kapitel 4A Kernwortschatz"
+                    generalExplanation: "These four expressions are essential B2 idioms for discussing intercultural communication.",
+                    grammarRuleTag: "Wichtige Ausdrücke (Deutsch – Englisch)"
                 ),
                 QuizQuestion(
                     id: "cn-quiz-3",
                     skill: .grammar,
                     level: .b2,
-                    type: .sentenceOrdering,
-                    prompt: "Bilde den Satz aus der heutigen Unterrichtsnotiz:",
-                    contextGerman: "English: Specialist knowledge can be exchanged faster today.",
-                    options: [],
-                    correctOption: "",
-                    optionExplanations: [:],
-                    matchingPairs: [],
-                    scrambledTokens: ["Fachwissen", "lässt", "sich", "heute", "schneller", "austauschen."],
-                    correctOrderedSentence: "Fachwissen lässt sich heute schneller austauschen.",
-                    generalExplanation: "The conjugated verb 'lässt' stands in position 2, followed by the reflexive pronoun 'sich', and the infinitive 'austauschen' at the end.",
-                    grammarRuleTag: "Wortstellung mit 'sich lassen'"
-                )
-            ],
-            vocabularyItems: [
-                VocabularyItem(
-                    id: "cn-voc-1",
-                    germanTerm: "prägen",
-                    englishMeaning: "to shape, characterize, leave a mark on",
-                    level: .b2,
-                    topic: .dailyLife,
-                    partOfSpeech: .verb,
-                    article: nil,
-                    pluralForm: nil,
-                    infinitive: "prägen",
-                    commonVerbForms: "prägt · prägte · hat geprägt",
-                    grammarNote: "Transitive verb (+ Akkusativ); Partizip I/II as adjective: prägend / geprägt von",
-                    exampleGerman: "Digitale Medien prägen unseren heutigen Alltag stärker als je zuvor.",
-                    exampleEnglish: "Digital media shape our everyday lives today more strongly than ever before.",
-                    phoneticHint: "PRAY-gen"
-                ),
-                VocabularyItem(
-                    id: "cn-voc-2",
-                    germanTerm: "abwägen",
-                    englishMeaning: "to weigh up, balance (pros and cons)",
-                    level: .b2,
-                    topic: .work,
-                    partOfSpeech: .verb,
-                    article: nil,
-                    pluralForm: nil,
-                    infinitive: "abwägen",
-                    commonVerbForms: "wägt ab · wog ab · hat abgewogen",
-                    grammarNote: "Separable verb: Vor- und Nachteile gegeneinander abwägen",
-                    exampleGerman: "Vor einer wichtigen Entscheidung sollte man alle Vor- und Nachteile sorgfältig abwägen.",
-                    exampleEnglish: "Before an important decision, one should carefully weigh all pros and cons.",
-                    phoneticHint: "AP-vay-gen"
-                ),
-                VocabularyItem(
-                    id: "cn-voc-3",
-                    germanTerm: "die Aufmerksamkeit",
-                    englishMeaning: "attention, attentiveness",
-                    level: .b2,
-                    topic: .health,
-                    partOfSpeech: .noun,
-                    article: "die",
-                    pluralForm: "die Aufmerksamkeiten",
-                    infinitive: nil,
-                    commonVerbForms: nil,
-                    grammarNote: "Aufmerksamkeit schenken (+ Dat.) = to pay attention to",
-                    exampleGerman: "Entscheidend ist ein bewusster Umgang mit der eigenen Aufmerksamkeit.",
-                    exampleEnglish: "What is decisive is handling one's own attention mindfully.",
-                    phoneticHint: "OWF-merk-zam-kait"
-                ),
-                VocabularyItem(
-                    id: "cn-voc-4",
-                    germanTerm: "anspruchsvoll",
-                    englishMeaning: "demanding, challenging, sophisticated",
-                    level: .b2,
-                    topic: .work,
-                    partOfSpeech: .adjective,
-                    article: nil,
-                    pluralForm: nil,
-                    infinitive: nil,
-                    commonVerbForms: nil,
-                    grammarNote: "Derived from 'der Anspruch' (claim / standard / demand)",
-                    exampleGerman: "In Kapitel 4A bearbeiten wir einen sprachlich anspruchsvollen Hörtext.",
-                    exampleEnglish: "In Chapter 4A we are working on a linguistically demanding listening text.",
-                    phoneticHint: "AN-shprookhs-fol"
-                )
-            ]
-        ),
-
-        // 2. PREVIOUS CLASS NOTE SAMPLE (2026-11-27) — Erkundungen B2 Kapitel 3B
-        ClassNoteSession(
-            id: "classnote-2026-11-27",
-            dateISO: "2026-11-27",
-            displayDateLabel: "27 Nov 2026",
-            courseTitle: "Erkundungen B2 · Kapitel 3B",
-            subtitle: "Bewerbungsgespräch, Konjunktiv II der Vergangenheit & Redemittel",
-            level: .b2,
-            teacherOrSourceTag: "Unterrichtsnotiz · Kapitel 3B",
-            listeningSection: ClassNoteListeningSection(
-                title: "Hörnotiz: Rückblick auf ein Vorstellungsgespräch",
-                audioFileName: "",
-                summaryNote: "Uses on-device German synthesis (or attach an MP3 filename). Focuses on expressing retrospective wishes with 'hätte ... sollen'.",
-                userTranscriptGerman: "„Im Nachhinein hätte ich mich noch genauer über die internationalen Standorte der Firma informieren sollen. Trotzdem lief das Gespräch mit der Personalabteilung sehr konstruktiv.“",
-                userTranslationEnglish: "'In hindsight, I should have informed myself even more thoroughly about the company's international locations. Nevertheless, the conversation with the HR department went very constructively.'",
-                comprehensionQuestions: [
-                    ListeningQuestion(
-                        id: "cn-27-q1",
-                        kind: .mainIdea,
-                        prompt: "What does the speaker wish they had done differently before the interview?",
-                        sentenceWithBlank: nil,
-                        options: [
-                            "Researched the company's international locations more thoroughly",
-                            "Arrived two hours earlier at reception",
-                            "Declined the invitation from HR"
-                        ],
-                        correctAnswer: "Researched the company's international locations more thoroughly",
-                        explanation: "'hätte ich mich noch genauer über die internationalen Standorte ... informieren sollen' expresses retrospective regret/advice."
-                    )
-                ]
-            ),
-            readingPassage: ReadingPassage(
-                id: "cn-read-2026-11-27",
-                titleGerman: "Kapitel 3B Notiz: Erfolgreich verhandeln im Beruf",
-                titleEnglish: "Chapter 3B Note: Negotiating Successfully at Work",
-                level: .b2,
-                format: .article,
-                topic: "Work & Career",
-                estimatedMinutes: 3,
-                summaryEnglish: "Class summary on how to structure arguments politely in professional meetings.",
-                paragraphs: [
-                    ReadingParagraph(
-                        id: "cn27-p1",
-                        speaker: nil,
-                        germanText: "Wer in einer Verhandlung überzeugen möchte, sollte nicht nur eigene Forderungen stellen, sondern auch den Nutzen für das gesamte Team hervorheben.",
-                        englishTranslation: "Anyone who wants to be convincing in a negotiation should not only make their own demands, but also highlight the benefit for the entire team."
-                    )
-                ],
-                glossary: [
-                    "hervorheben": WordGlossaryEntry(
-                        normalizedKey: "hervorheben",
-                        surfaceWord: "hervorheben",
-                        lemma: "hervorheben",
-                        partOfSpeech: "Verb",
-                        englishMeaning: "to emphasize, highlight, stress",
-                        article: nil,
-                        pluralForm: nil,
-                        verbForms: "hebt hervor · hob hervor · hat hervorgehoben",
-                        exampleGerman: "Die Projektleiterin hob die gute Zusammenarbeit im Team hervor.",
-                        exampleEnglish: "The project manager highlighted the good cooperation within the team."
-                    )
-                ],
-                questions: [
-                    ReadingComprehensionQuestion(
-                        id: "cn27-rq1",
-                        prompt: "What makes a workplace negotiation more convincing according to the note?",
-                        options: [
-                            "Highlighting the benefit for the entire team ('den Nutzen für das gesamte Team hervorheben')",
-                            "Refusing every compromise",
-                            "Speaking only in short commands"
-                        ],
-                        correctIndex: 0,
-                        explanation: "The note advises highlighting the benefit for the whole team in addition to one's own requests."
-                    )
-                ],
-                sourceStatus: .bundledOffline
-            ),
-            quizQuestions: [
-                QuizQuestion(
-                    id: "cn27-quiz-1",
-                    skill: .grammar,
-                    level: .b2,
                     type: .fillInBlank,
-                    prompt: "Ergänze den Konjunktiv II der Vergangenheit mit Modalverb:",
-                    contextGerman: "Im Nachhinein ______ ich mich genauer über die Firma informieren sollen.",
-                    options: ["hätte", "würde", "wäre", "hatte"],
-                    correctOption: "hätte",
+                    prompt: "Ergänze den proportionalen Vergleichssatz („Je … desto …“) aus dem Interview:",
+                    contextGerman: "Je besser ich mich in Fremdsprachen unterhalten kann, ______ größer ist die Chance, mit anderen Menschen ins Gespräch zu kommen.",
+                    options: ["desto", "als", "wie", "obwohl"],
+                    correctOption: "desto",
                     optionExplanations: [
-                        "hätte": "Correct! Retrospective modal constructions in Konjunktiv II use 'hätte + Infinitiv + Modalverb im Infinitiv' ('hätte ... informieren sollen').",
-                        "würde": "Incorrect: 'würde' is not used with the double-infinitive past modal construction.",
-                        "wäre": "Incorrect: 'sollen' and 'informieren' form their perfect tense with 'haben' ('hätte'), not 'sein'.",
-                        "hatte": "Incorrect: 'hatte' is indicative past (Plusquamperfekt), whereas unreal retrospective regret requires 'hätte'."
+                        "desto": "Correct! 'Je + Komparativ (+ Verb am Ende), desto/umso + Komparativ (+ Verb an Position 2)' expresses proportional comparison.",
+                        "als": "Incorrect: 'als' is used after a simple comparative ('besser als'), not to introduce the second clause of 'je ... desto'.",
+                        "wie": "Incorrect: 'so ... wie' expresses equality, not proportional increase.",
+                        "obwohl": "Incorrect: 'obwohl' expresses concession (although)."
                     ],
                     matchingPairs: [],
                     scrambledTokens: [],
                     correctOrderedSentence: "",
-                    generalExplanation: "To say 'I should have done X' in German, use: Ich hätte X machen sollen.",
-                    grammarRuleTag: "Konjunktiv II der Vergangenheit mit Modalverben"
+                    generalExplanation: "In 'Je ..., desto ...' sentences, the 'je'-clause is a subordinate clause (verb at the end: 'unterhalten kann') and the 'desto'-clause has the verb immediately after the comparative ('desto größer ist...').",
+                    grammarRuleTag: "Proportionale Sätze (Je … desto …)"
+                ),
+                QuizQuestion(
+                    id: "cn-quiz-4",
+                    skill: .grammar,
+                    level: .b2,
+                    type: .sentenceOrdering,
+                    prompt: "Bilde den B2-Antwortsatz zur Frage „Wie kann man meinen Horizont erweitern?“:",
+                    contextGerman: "English: Travelling helps me broaden my horizons.",
+                    options: [],
+                    correctOption: "",
+                    optionExplanations: [:],
+                    matchingPairs: [],
+                    scrambledTokens: ["Reisen", "hilft", "mir,", "meinen", "Horizont", "zu", "erweitern."],
+                    correctOrderedSentence: "Reisen hilft mir, meinen Horizont zu erweitern.",
+                    generalExplanation: "'Helfen' takes the Dative case ('mir') followed by an infinitive clause with 'zu + Infinitiv' ('zu erweitern') at the end.",
+                    grammarRuleTag: "Infinitivsätze mit 'zu'"
                 )
             ],
             vocabularyItems: [
                 VocabularyItem(
-                    id: "cn27-voc-1",
-                    germanTerm: "hervorheben",
-                    englishMeaning: "to highlight, emphasize",
-                    level: .b2,
-                    topic: .work,
-                    partOfSpeech: .verb,
-                    article: nil,
-                    pluralForm: nil,
-                    infinitive: "hervorheben",
-                    commonVerbForms: "hebt hervor · hob hervor · hat hervorgehoben",
-                    grammarNote: "Separable strong verb (+ Akkusativ)",
-                    exampleGerman: "Im Vorstellungsgespräch solltest du deine praktischen Erfahrungen hervorheben.",
-                    exampleEnglish: "In the job interview you should highlight your practical experience.",
-                    phoneticHint: "her-FOR-hay-ben"
+                    id: "cn-voc-kultur",
+                    germanTerm: "die Kultur",
+                    englishMeaning: "culture",
+                    level: .b1,
+                    topic: .relationships,
+                    partOfSpeech: .noun,
+                    article: "die",
+                    pluralForm: "die Kulturen",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "andere Kulturen kennenlernen (to get to know other cultures)",
+                    exampleGerman: "Was können wir im Alltag von anderen Kulturen lernen?",
+                    exampleEnglish: "What can we learn from other cultures in everyday life?",
+                    phoneticHint: "kool-TOOR"
                 ),
                 VocabularyItem(
-                    id: "cn27-voc-2",
-                    germanTerm: "im Nachhinein",
-                    englishMeaning: "in hindsight, retrospectively, afterwards",
+                    id: "cn-voc-gelassenheit",
+                    germanTerm: "die Gelassenheit",
+                    englishMeaning: "calmness, composure",
+                    level: .b2,
+                    topic: .health,
+                    partOfSpeech: .noun,
+                    article: "die",
+                    pluralForm: "no plural",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "Adjective: gelassen (calm / relaxed)",
+                    exampleGerman: "Was wir von anderen Kulturen lernen können, ist Gelassenheit.",
+                    exampleEnglish: "What we can learn from other cultures is being more relaxed.",
+                    phoneticHint: "geh-LAS-sen-hait"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-lebensplanung",
+                    germanTerm: "die Lebensplanung",
+                    englishMeaning: "life planning",
+                    level: .b2,
+                    topic: .dailyLife,
+                    partOfSpeech: .noun,
+                    article: "die",
+                    pluralForm: "die Lebensplanungen",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "längerfristige Lebensplanung (long-term life planning)",
+                    exampleGerman: "In Deutschland spielt die längerfristige Lebensplanung oft eine große Rolle.",
+                    exampleEnglish: "In Germany, long-term life planning often plays a major role.",
+                    phoneticHint: "LAY-bens-plah-noong"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-leichtigkeit",
+                    germanTerm: "die Leichtigkeit",
+                    englishMeaning: "lightness, ease",
+                    level: .b2,
+                    topic: .health,
+                    partOfSpeech: .noun,
+                    article: "die",
+                    pluralForm: "no plural",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "mit mehr Leichtigkeit in die Arbeit gehen",
+                    exampleGerman: "Wir könnten mit mehr Leichtigkeit in die Arbeit gehen.",
+                    exampleEnglish: "We could approach our work with a lighter attitude.",
+                    phoneticHint: "LAIKH-tikh-kait"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-leichte-schulter",
+                    germanTerm: "etwas auf die leichte Schulter nehmen",
+                    englishMeaning: "to take something lightly",
                     level: .b2,
                     topic: .dailyLife,
                     partOfSpeech: .phrase,
                     article: nil,
                     pluralForm: nil,
+                    infinitive: "auf die leichte Schulter nehmen",
+                    commonVerbForms: "nimmt · nahm · hat genommen",
+                    grammarNote: "Redewendung (+ Akkusativ)",
+                    exampleGerman: "Wir könnten manche Pflichten ein bisschen mehr auf die leichte Schulter nehmen.",
+                    exampleEnglish: "We could take some duties a little less seriously.",
+                    phoneticHint: "owf dee LAIKH-teh SHOOL-ter nay-men"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-sichtweise",
+                    germanTerm: "die Sichtweise",
+                    englishMeaning: "point of view, perspective",
+                    level: .b2,
+                    topic: .relationships,
+                    partOfSpeech: .noun,
+                    article: "die",
+                    pluralForm: "die Sichtweisen",
                     infinitive: nil,
                     commonVerbForms: nil,
-                    grammarNote: "Often paired with Konjunktiv II der Vergangenheit",
-                    exampleGerman: "Im Nachhinein erwies sich die Entscheidung als völlig richtig.",
-                    exampleEnglish: "In hindsight, the decision turned out to be completely right.",
-                    phoneticHint: "im NAKH-hi-nain"
+                    grammarNote: "Verständnis für andere Sichtweisen entwickeln",
+                    exampleGerman: "Wie können wir unser Verständnis für andere Kulturen und deren Sichtweisen verbessern?",
+                    exampleEnglish: "How can we improve our understanding of other cultures and their perspectives?",
+                    phoneticHint: "ZIKHT-vai-zeh"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-austauschen",
+                    germanTerm: "sich austauschen",
+                    englishMeaning: "to exchange ideas / thoughts",
+                    level: .b2,
+                    topic: .relationships,
+                    partOfSpeech: .verb,
+                    article: nil,
+                    pluralForm: nil,
+                    infinitive: "sich austauschen",
+                    commonVerbForms: "tauscht sich aus · tauschte sich aus · hat sich ausgetauscht",
+                    grammarNote: "sich mit jemandem über (+ Akk.) austauschen",
+                    exampleGerman: "Man kann sich mit Menschen aus anderen Ländern austauschen.",
+                    exampleEnglish: "One can exchange ideas with people from other countries.",
+                    phoneticHint: "OWS-tow-shen"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-auslandsaufenthalt",
+                    germanTerm: "der Auslandsaufenthalt",
+                    englishMeaning: "stay abroad",
+                    level: .b2,
+                    topic: .travel,
+                    partOfSpeech: .noun,
+                    article: "der",
+                    pluralForm: "die Auslandsaufenthalte",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "Compound: das Ausland + der Aufenthalt",
+                    exampleGerman: "Außerdem sind Auslandsaufenthalte während des Studiums wertvoll.",
+                    exampleEnglish: "In addition, stays abroad during university studies are valuable.",
+                    phoneticHint: "OWS-lants-owf-ent-halt"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-offenheit",
+                    germanTerm: "die Offenheit",
+                    englishMeaning: "open-mindedness, openness",
+                    level: .b2,
+                    topic: .relationships,
+                    partOfSpeech: .noun,
+                    article: "die",
+                    pluralForm: "no plural",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "Paired with 'die Neugier' (curiosity)",
+                    exampleGerman: "Die Basis für interkulturelles Lernen sind Offenheit und Neugier.",
+                    exampleEnglish: "The foundation for intercultural learning is openness and curiosity.",
+                    phoneticHint: "OF-fen-hait"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-neugier",
+                    germanTerm: "die Neugier",
+                    englishMeaning: "curiosity",
+                    level: .b2,
+                    topic: .relationships,
+                    partOfSpeech: .noun,
+                    article: "die",
+                    pluralForm: "no plural",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "Adjective: neugierig auf (+ Akkusativ)",
+                    exampleGerman: "Ohne Neugier fehlt die Motivation, sich mit anderen Werten auseinanderzusetzen.",
+                    exampleEnglish: "Without curiosity, the motivation to engage with other values is missing.",
+                    phoneticHint: "NOY-geer"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-ethnozentrismus",
+                    germanTerm: "der Ethnozentrismus",
+                    englishMeaning: "ethnocentrism",
+                    level: .b2,
+                    topic: .relationships,
+                    partOfSpeech: .noun,
+                    article: "der",
+                    pluralForm: "no plural",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "Gegenstück zu einer offenen interkulturellen Haltung",
+                    exampleGerman: "Ethnozentrismus bedeutet, dass man die eigene Kultur für besser als andere Kulturen hält.",
+                    exampleEnglish: "Ethnocentrism means considering one's own culture better than other cultures.",
+                    phoneticHint: "et-no-tsen-TRIS-moos"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-horizont",
+                    germanTerm: "der Horizont",
+                    englishMeaning: "horizon",
+                    level: .b2,
+                    topic: .travel,
+                    partOfSpeech: .noun,
+                    article: "der",
+                    pluralForm: "die Horizonte",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "den eigenen Horizont erweitern / öffnen",
+                    exampleGerman: "Reisen hilft mir, meinen Horizont zu erweitern.",
+                    exampleEnglish: "Travelling helps me broaden my horizons.",
+                    phoneticHint: "ho-ri-TSONT"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-weltanschauung",
+                    germanTerm: "die Weltanschauung",
+                    englishMeaning: "worldview, philosophy of life",
+                    level: .b2,
+                    topic: .relationships,
+                    partOfSpeech: .noun,
+                    article: "die",
+                    pluralForm: "die Weltanschauungen",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "sich mit anderen Weltanschauungen auseinandersetzen",
+                    exampleGerman: "Offenheit hilft uns, uns mit anderen Werten oder Weltanschauungen auseinanderzusetzen.",
+                    exampleEnglish: "Openness helps us engage with other values or worldviews.",
+                    phoneticHint: "VELT-an-show-oong"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-haltung",
+                    germanTerm: "die Haltung",
+                    englishMeaning: "attitude, mindset",
+                    level: .b2,
+                    topic: .relationships,
+                    partOfSpeech: .noun,
+                    article: "die",
+                    pluralForm: "die Haltungen",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "Im Modell 'Kopf – Herz – Hände' steht das Herz für die Haltung",
+                    exampleGerman: "Das Herz ist die Haltung, dass andere Dinge auch gut und spannend sein können.",
+                    exampleEnglish: "The heart is the attitude that other things can also be good and exciting.",
+                    phoneticHint: "HAL-toong"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-handlungskompetenz",
+                    germanTerm: "die Handlungskompetenz",
+                    englishMeaning: "ability to act, action competence",
+                    level: .b2,
+                    topic: .work,
+                    partOfSpeech: .noun,
+                    article: "die",
+                    pluralForm: "die Handlungskompetenzen",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "Im Modell 'Kopf – Herz – Hände' stehen die Hände für die Handlungskompetenz",
+                    exampleGerman: "Die Arme und Hände repräsentieren die interkulturelle Handlungskompetenz.",
+                    exampleEnglish: "The arms and hands represent intercultural action competence.",
+                    phoneticHint: "HAND-loongs-kom-peh-tents"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-denkmuster",
+                    germanTerm: "das Denkmuster",
+                    englishMeaning: "pattern of thinking",
+                    level: .b2,
+                    topic: .relationships,
+                    partOfSpeech: .noun,
+                    article: "das",
+                    pluralForm: "die Denkmuster",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "in stereotype Denkmuster verfallen (to fall into stereotypical patterns of thinking)",
+                    exampleGerman: "Wie vermeiden wir, in stereotype Denkmuster zu verfallen?",
+                    exampleEnglish: "How do we avoid falling into stereotypical patterns of thinking?",
+                    phoneticHint: "DENK-moos-ter"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-klischee",
+                    germanTerm: "das Klischee",
+                    englishMeaning: "stereotype, cliché",
+                    level: .b2,
+                    topic: .relationships,
+                    partOfSpeech: .noun,
+                    article: "das",
+                    pluralForm: "die Klischees",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "Compound: die Klischeevorstellung (stereotypical assumption)",
+                    exampleGerman: "Es ist wichtig, sich eigener Klischees und Vorurteile bewusst zu sein.",
+                    exampleEnglish: "It is important to be aware of one's own clichés and prejudices.",
+                    phoneticHint: "klee-SHAY"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-hinterfragen",
+                    germanTerm: "hinterfragen",
+                    englishMeaning: "to question, scrutinize critically",
+                    level: .b2,
+                    topic: .work,
+                    partOfSpeech: .verb,
+                    article: nil,
+                    pluralForm: nil,
+                    infinitive: "hinterfragen",
+                    commonVerbForms: "hinterfragt · hinterfragte · hat hinterfragt",
+                    grammarNote: "Inseparable verb (stress on -fra-): hat hinterfragt",
+                    exampleGerman: "Man sollte seine Klischeevorstellungen regelmäßig hinterfragen.",
+                    exampleEnglish: "One should regularly question one's stereotypical assumptions.",
+                    phoneticHint: "hin-ter-FRAH-gen"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-identitaet",
+                    germanTerm: "die Identität",
+                    englishMeaning: "identity",
+                    level: .b2,
+                    topic: .relationships,
+                    partOfSpeech: .noun,
+                    article: "die",
+                    pluralForm: "die Identitäten",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "die kulturelle Identität (cultural identity)",
+                    exampleGerman: "Können wir sicherstellen, dass wir die kulturelle Identität anderer nicht verletzen?",
+                    exampleEnglish: "Can we ensure that we do not offend the cultural identity of others?",
+                    phoneticHint: "ee-den-ti-TAYT"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-aufeinander-zugehen",
+                    germanTerm: "aufeinander zugehen",
+                    englishMeaning: "to make an effort to understand each other / move towards each other",
+                    level: .b2,
+                    topic: .relationships,
+                    partOfSpeech: .verb,
+                    article: nil,
+                    pluralForm: nil,
+                    infinitive: "aufeinander zugehen",
+                    commonVerbForms: "geht aufeinander zu · ging aufeinander zu · ist aufeinander zugegangen",
+                    grammarNote: "ein Stück aufeinander zugehen",
+                    exampleGerman: "Wenn beide Seiten ein Stück aufeinander zugehen, macht das einen Unterschied.",
+                    exampleEnglish: "If both sides make an effort to move towards each other, it makes a difference.",
+                    phoneticHint: "owf-ai-NAN-der TSOO-gay-en"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-wertesystem",
+                    germanTerm: "das Wertesystem",
+                    englishMeaning: "value system",
+                    level: .b2,
+                    topic: .relationships,
+                    partOfSpeech: .noun,
+                    article: "das",
+                    pluralForm: "die Wertesysteme",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "mit dem eigenen Wertesystem kollidieren (to conflict with one's own value system)",
+                    exampleGerman: "Manchmal kollidieren Prinzipien stark mit dem eigenen Wertesystem.",
+                    exampleEnglish: "Sometimes principles conflict strongly with one's own value system.",
+                    phoneticHint: "VER-teh-züs-taym"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-beduerfnisse",
+                    germanTerm: "die Bedürfnisse",
+                    englishMeaning: "needs (singular: das Bedürfnis)",
+                    level: .b2,
+                    topic: .health,
+                    partOfSpeech: .noun,
+                    article: "das (Pl: die)",
+                    pluralForm: "die Bedürfnisse",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "über eigene Bedürfnisse hinweggehen (to disregard one's own needs)",
+                    exampleGerman: "Ich kann über meine eigenen Bedürfnisse trotzdem nicht komplett hinweggehen.",
+                    exampleEnglish: "I still cannot completely disregard my own needs.",
+                    phoneticHint: "beh-DÜRF-nis-seh"
                 )
             ]
         )

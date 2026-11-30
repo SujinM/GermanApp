@@ -80,23 +80,25 @@ final class GermanAppTests: XCTestCase {
 
     func testClassNotesByDateAndMP3TranscriptUpdate() {
         let store = LearningStore(inMemoryDefaultsOnly: true)
-        XCTAssertGreaterThanOrEqual(store.classNotesByDate.count, 2, "Should seed Today's Class Note and previous class note")
+        XCTAssertEqual(store.classNotesByDate.count, 1, "Should only include Today's 30 Nov 2026 Class Note (27 Nov 2026 removed)")
 
         let todayNote = store.classNotesByDate.first!
         XCTAssertEqual(todayNote.dateISO, "2026-11-30")
         XCTAssertEqual(todayNote.listeningSection.audioFileName, "10_erkundungen_b2_4A.mp3")
+        XCTAssertEqual(todayNote.listeningSection.parallelTranscript.count, 12, "Should include all 12 parallel German/English interview turns")
+        XCTAssertNotNil(todayNote.listeningSection.studyGuide, "Should include B2 study notes, idioms, Kopf-Herz-Hände, and 5 speaking Q&As")
+        XCTAssertEqual(todayNote.vocabularyItems.count, 22, "Should include all 22 vocabulary items from the interview notes")
         XCTAssertFalse(todayNote.readingPassage.paragraphs.isEmpty)
         XCTAssertFalse(todayNote.quizQuestions.isEmpty)
-        XCTAssertFalse(todayNote.vocabularyItems.isEmpty)
 
-        // Verify saving the MP3 transcript later persists in SQLite
+        // Verify saving personal scratchpad notes persists in SQLite
         store.updateClassNoteTranscript(
             sessionID: todayNote.id,
-            germanTranscript: "Hier ist das Transkript zu Erkundungen B2 Kapitel 4A.",
-            englishTranslation: "Here is the transcript for Erkundungen B2 Chapter 4A."
+            germanTranscript: "Zusätzliche Notiz zu Kopf – Herz – Hände.",
+            englishTranslation: "Additional note on Head – Heart – Hands."
         )
 
         let reloaded = store.classNotesByDate.first(where: { $0.id == todayNote.id })
-        XCTAssertEqual(reloaded?.listeningSection.userTranscriptGerman, "Hier ist das Transkript zu Erkundungen B2 Kapitel 4A.")
+        XCTAssertEqual(reloaded?.listeningSection.userTranscriptGerman, "Zusätzliche Notiz zu Kopf – Herz – Hände.")
     }
 }

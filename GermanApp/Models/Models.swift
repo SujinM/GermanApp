@@ -372,13 +372,14 @@ struct QuizAttemptRecord: Identifiable, Codable, Hashable {
     }
 }
 
-// MARK: - 5. Class Notes (Arranged by Date with Listening, Reading, Quiz, and Vocabulary Sections)
+// MARK: - 5. Class Notes (Arranged by Date with Listening, Reading, Quiz, Vocabulary, and My Notes Sections)
 
 enum ClassNoteTopicTab: String, CaseIterable, Identifiable {
     case listening = "Listening"
     case reading = "Reading"
     case quiz = "Quiz"
-    case vocabulary = "Vocabulary"
+    case vocabulary = "Vocab"
+    case notes = "Notes"
 
     var id: String { rawValue }
 
@@ -388,6 +389,7 @@ enum ClassNoteTopicTab: String, CaseIterable, Identifiable {
         case .reading: return "book.pages.fill"
         case .quiz: return "checkmark.seal.fill"
         case .vocabulary: return "character.book.closed.fill"
+        case .notes: return "square.and.pencil"
         }
     }
 
@@ -397,14 +399,58 @@ enum ClassNoteTopicTab: String, CaseIterable, Identifiable {
         case .reading: return SkillCategory.reading.tintColor
         case .quiz: return SkillCategory.grammar.tintColor
         case .vocabulary: return SkillCategory.vocabulary.tintColor
+        case .notes: return Color(red: 0.16, green: 0.52, blue: 0.48)
         }
     }
+}
+
+struct ParallelTranscriptPair: Identifiable, Codable, Hashable {
+    let id: String
+    let turnNumber: Int
+    let speakerGerman: String
+    let speakerEnglish: String
+    let germanParagraphs: [String]
+    let englishParagraphs: [String]
+}
+
+struct ClassNoteExpressionNote: Identifiable, Codable, Hashable {
+    var id: String { germanExpression }
+    let germanExpression: String
+    let englishMeaning: String
+    let exampleGerman: String?
+    let exampleEnglish: String?
+}
+
+struct InterculturalCompetenceLevel: Identifiable, Codable, Hashable {
+    var id: String { symbolTitle }
+    let emoji: String
+    let symbolTitle: String
+    let descriptionEnglish: String
+    let exampleEnglish: String
+}
+
+struct B2SpeakingQAItem: Identifiable, Codable, Hashable {
+    let id: String
+    let questionGerman: String
+    let answerGerman: String
+    let answerEnglish: String?
+}
+
+struct ClassNoteStudyGuide: Codable, Hashable {
+    var summaryTitle: String
+    var summaryPoints: [String]
+    var summaryConclusion: String
+    var keyExpressions: [ClassNoteExpressionNote]
+    var competenceLevels: [InterculturalCompetenceLevel]
+    var speakingQuestions: [B2SpeakingQAItem]
 }
 
 struct ClassNoteListeningSection: Codable, Hashable {
     var title: String
     var audioFileName: String
     var summaryNote: String
+    var parallelTranscript: [ParallelTranscriptPair] = []
+    var studyGuide: ClassNoteStudyGuide? = nil
     var userTranscriptGerman: String
     var userTranslationEnglish: String
     var comprehensionQuestions: [ListeningQuestion]

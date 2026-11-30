@@ -313,11 +313,13 @@ final class SQLiteCurriculumDatabase {
     // MARK: - Class Notes CRUD (Ordered by Date Descending)
 
     func seedBundledClassNotesIfNeeded() {
+        // Remove the removed 27 Nov 2026 class note from any existing local SQLite database
+        executeRawSQL("DELETE FROM class_note_sessions WHERE id = 'classnote-2026-11-27';")
+
         let existing = fetchAllClassNotes()
         let existingByID = Dictionary(uniqueKeysWithValues: existing.map { ($0.id, $0) })
         for var session in SampleContent.classNoteSessions {
             if let old = existingByID[session.id] {
-                // Preserve any user-typed German transcript or English notes while syncing updated audio filenames/metadata
                 if !old.listeningSection.userTranscriptGerman.isEmpty {
                     session.listeningSection.userTranscriptGerman = old.listeningSection.userTranscriptGerman
                 }

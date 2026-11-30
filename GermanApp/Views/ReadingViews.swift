@@ -98,6 +98,7 @@ struct FilterPillButton: View {
                 )
                 .foregroundStyle(isSelected ? .white : .primary)
                 .clipShape(Capsule())
+                .contentShape(Capsule())
         }
         .buttonStyle(.plain)
     }
@@ -424,6 +425,7 @@ struct ReadingDetailView: View {
                                 RoundedRectangle(cornerRadius: 12, style: .continuous)
                                     .fill(backgroundForOption(isSelected: isSelected, isCorrect: isCorrect))
                             )
+                            .contentShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                         }
                         .buttonStyle(.plain)
                     }
@@ -463,6 +465,7 @@ struct ReadingDetailView: View {
                 .frame(minHeight: 48)
                 .background(Color(red: 0.16, green: 0.52, blue: 0.48))
                 .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+                .contentShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
             }
             .buttonStyle(.plain)
         }

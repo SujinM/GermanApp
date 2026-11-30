@@ -67,7 +67,13 @@ struct VocabularyHubView: View {
                     } label: {
                         Label("DB & Audio", systemImage: "cylinder.split.1x2.fill")
                             .font(.caption.weight(.semibold))
+                            .padding(.horizontal, 10)
+                            .padding(.vertical, 6)
+                            .background(Color(.tertiarySystemFill))
+                            .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                            .contentShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
                     }
+                    .buttonStyle(.plain)
                     .accessibilityLabel("SQLite Database and Audio Guide")
                 }
 
@@ -78,8 +84,15 @@ struct VocabularyHubView: View {
                         viewModel.showingCustomWordSheet = true
                     } label: {
                         Label("Add Word", systemImage: "plus.circle.fill")
-                            .font(.subheadline.weight(.semibold))
+                            .font(.caption.weight(.bold))
+                            .padding(.horizontal, 10)
+                            .padding(.vertical, 6)
+                            .background(Color(red: 0.82, green: 0.45, blue: 0.18).opacity(0.15))
+                            .foregroundStyle(Color(red: 0.82, green: 0.45, blue: 0.18))
+                            .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                            .contentShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
                     }
+                    .buttonStyle(.plain)
                     .accessibilityLabel("Add custom German word to SQLite database")
                 }
             }
@@ -517,7 +530,9 @@ struct AddCustomWordSheet: View {
                             speechService.speakGerman(viewModel.draftGermanTerm, id: "preview-draft")
                         } label: {
                             Label("Test Pronunciation with On-Device German Voice", systemImage: "speaker.wave.2.fill")
+                                .contentShape(Rectangle())
                         }
+                        .buttonStyle(.plain)
                     }
                 }
 
@@ -532,6 +547,7 @@ struct AddCustomWordSheet: View {
                     Button("Cancel") {
                         dismiss()
                     }
+                    .buttonStyle(.plain)
                 }
                 ToolbarItem(placement: .topBarTrailing) {
                     Button("Save") {
@@ -539,6 +555,7 @@ struct AddCustomWordSheet: View {
                         dismiss()
                     }
                     .fontWeight(.bold)
+                    .buttonStyle(.plain)
                     .disabled(!viewModel.canSaveDraftWord)
                 }
             }
@@ -630,6 +647,7 @@ struct DatabaseAndAudioGuideSheet: View {
                                 exportedJSONPreview = store.database.exportVocabularyAsJSON()
                             }
                             .font(.caption.weight(.semibold))
+                            .buttonStyle(.plain)
                         }
 
                         if !exportedJSONPreview.isEmpty {
@@ -668,6 +686,7 @@ struct DatabaseAndAudioGuideSheet: View {
                         dismiss()
                     }
                     .fontWeight(.semibold)
+                    .buttonStyle(.plain)
                 }
             }
         }
@@ -885,7 +904,9 @@ struct SRSFlashcardSessionSheet: View {
                                 .frame(minHeight: 50)
                                 .background(Color(red: 0.16, green: 0.52, blue: 0.48))
                                 .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+                                .contentShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
                         }
+                        .buttonStyle(.plain)
                         .padding(.horizontal, 32)
                         .padding(.top, 8)
                     }
@@ -900,6 +921,7 @@ struct SRSFlashcardSessionSheet: View {
                     Button("Close") {
                         dismiss()
                     }
+                    .buttonStyle(.plain)
                 }
             }
             .onAppear {

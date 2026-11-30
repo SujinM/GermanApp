@@ -2,14 +2,14 @@
 //  SpeechService.swift
 //  GermanApp
 //
-//  Hybrid German Audio Architecture:
-//  1. Primary: Checks if a recorded native audio file (`.m4a`, `.mp3`, `.wav`) is available
-//     in the App Bundle (`Bundle.main`) or downloaded in `Documents/AudioCache/<fileName>`.
-//     Plays it via `AVAudioPlayer` with real-time adjustable playback rate (`enableRate = true`, 0.75x–1.25x),
-//     live elapsed/duration tracking, scrubbing, and +/- 10s skip controls.
-//  2. Fallback: Seamlessly falls back to Apple's on-device `AVSpeechSynthesizer` (`de-DE`)
-//     so every single German word, example sentence, user-added custom word, and transcript segment
-//     has instant offline pronunciation.
+//  Advanced Hybrid German Audio & MP3 Transport Engine:
+//  1. Primary MP3 / Audio Player (`AVAudioPlayer`):
+//     - Play, Pause (preserving current timestamp), Resume, and Restart
+//     - Move backward (-30s, -10s) and Move forward (+10s, +30s)
+//     - Smooth timeline slider scrubbing with elapsed (`0:00`) and remaining (`-3:45`) timestamps
+//     - Variable playback rate (`0.75×`, `0.9×`, `1.0×`, `1.15×`, `1.25×`)
+//  2. Fallback On-Device Synthesizer (`AVSpeechSynthesizer` `de-DE`):
+//     - Plays any German word, sentence, or custom vocabulary item immediately offline.
 //
 
 import Foundation
@@ -19,14 +19,16 @@ import Combine
 @MainActor
 final class SpeechService: NSObject, ObservableObject, AVSpeechSynthesizerDelegate, AVAudioPlayerDelegate {
     @Published var isSpeaking: Bool = false
+    @Published var isPaused: Bool = false
     @Published var currentSpokenID: String? = nil
-    @Published var playbackSpeedMultiplier: Double = 1.0 // 0.75, 1.0, 1.15, 1.25
+    @Published var playbackSpeedMultiplier: Double = 1.0 // 0.75, 0.9, 1.0, 1.15, 1.25
     @Published var lastPlaybackModeDescription: String = "On-Device iOS German Synthesis (de-DE)"
 
     // MP3 / AVAudioPlayer Timeline Tracking
     @Published var audioCurrentTime: TimeInterval = 0
     @Published var audioDuration: TimeInterval = 0
     @Published var isPlayingBundledAudioFile: Bool = false
+    @Published var loadedAudioFileName: String? = nil
 
     private let synthesizer = AVSpeechSynthesizer()
     private var audioPlayer: AVAudioPlayer?
@@ -40,7 +42,7 @@ final class SpeechService: NSObject, ObservableObject, AVSpeechSynthesizerDelega
     }
 
     var availableSpeeds: [Double] {
-        [0.75, 1.0, 1.15, 1.25]
+        [0.75, 0.9, 1.0, 1.15, 1.25]
     }
 
     func speedLabel(for multiplier: Double) -> String {
@@ -56,18 +58,16 @@ final class SpeechService: NSObject, ObservableObject, AVSpeechSynthesizerDelega
         return String(format: "%d:%02d", mins, secs)
     }
 
-    /// Resolves a local `.m4a` / `.mp3` / `.wav` file from either `Documents/AudioCache` or `Bundle.main`.
+    /// Resolves a local `.mp3` / `.m4a` / `.wav` file from `Documents/AudioCache` or `Bundle.main`.
     func resolveLocalAudioURL(fileName: String?) -> URL? {
         guard let fileName = fileName, !fileName.isEmpty else { return nil }
 
-        // 1. Check Documents/AudioCache for downloaded offline audio packs
         let docs = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first
         if let cachedURL = docs?.appendingPathComponent("AudioCache").appendingPathComponent(fileName),
            FileManager.default.fileExists(atPath: cachedURL.path) {
             return cachedURL
         }
 
-        // 2. Check App Bundle
         let nsName = fileName as NSString
         let base = nsName.deletingPathExtension
         let ext = nsName.pathExtension.isEmpty ? "mp3" : nsName.pathExtension
@@ -77,11 +77,100 @@ final class SpeechService: NSObject, ObservableObject, AVSpeechSynthesizerDelega
         return Bundle.main.url(forResource: base, withExtension: ext, subdirectory: "Resources")
     }
 
-    /// Directly plays a bundled or cached `.mp3` / `.m4a` file (such as `17_erkundungen_b2_4A.mp3`).
+    /// Preloads metadata/duration for an MP3 file so the player shows the total duration even before pressing Play.
+    func preloadBundledAudioIfNeeded(named fileName: String, id: String) {
+        guard !fileName.isEmpty else { return }
+        if loadedAudioFileName == fileName, audioPlayer != nil { return }
+        guard let fileURL = resolveLocalAudioURL(fileName: fileName),
+              let player = try? AVAudioPlayer(contentsOf: fileURL) else { return }
+        player.delegate = self
+        player.enableRate = true
+        player.rate = Float(playbackSpeedMultiplier)
+        player.prepareToPlay()
+        self.audioPlayer = player
+        self.loadedAudioFileName = fileName
+        self.isPlayingBundledAudioFile = true
+        self.audioDuration = player.duration
+        self.audioCurrentTime = player.currentTime
+    }
+
+    /// Toggles Play / Pause (preserving position) for a bundled MP3 file such as `10_erkundungen_b2_4A.mp3`.
+    func togglePlayPauseBundledAudio(named fileName: String, id: String, fallbackText: String = "") {
+        // If already loaded with this file, toggle pause/resume cleanly
+        if loadedAudioFileName == fileName, let player = audioPlayer {
+            if player.isPlaying {
+                player.pause()
+                progressTimer?.invalidate()
+                isSpeaking = false
+                isPaused = true
+                return
+            } else {
+                try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .spokenAudio)
+                try? AVAudioSession.sharedInstance().setActive(true)
+                player.enableRate = true
+                player.rate = Float(playbackSpeedMultiplier)
+                player.play()
+                currentSpokenID = id
+                isSpeaking = true
+                isPaused = false
+                isPlayingBundledAudioFile = true
+                startProgressTimer()
+                return
+            }
+        }
+
+        // Otherwise load and start from beginning
+        playBundledAudioFile(named: fileName, id: id, fallbackText: fallbackText)
+    }
+
+    /// Directly plays a bundled or cached `.mp3` / `.m4a` file from the beginning.
     func playBundledAudioFile(named fileName: String, id: String, fallbackText: String = "") {
         stop()
+        loadedAudioFileName = fileName
         queuedSegments = [(id: id, text: fallbackText, audioFileName: fileName)]
         playNextInQueue(speedMultiplier: playbackSpeedMultiplier)
+    }
+
+    func pauseAudio() {
+        if let player = audioPlayer, player.isPlaying {
+            player.pause()
+            progressTimer?.invalidate()
+            isSpeaking = false
+            isPaused = true
+        } else if synthesizer.isSpeaking {
+            synthesizer.pauseSpeaking(at: .word)
+            isSpeaking = false
+            isPaused = true
+        }
+    }
+
+    func resumeAudio() {
+        if let player = audioPlayer, !player.isPlaying {
+            player.enableRate = true
+            player.rate = Float(playbackSpeedMultiplier)
+            player.play()
+            isSpeaking = true
+            isPaused = false
+            startProgressTimer()
+        } else if synthesizer.isPaused {
+            synthesizer.continueSpeaking()
+            isSpeaking = true
+            isPaused = false
+        }
+    }
+
+    func restartAudio() {
+        guard let player = audioPlayer else { return }
+        player.currentTime = 0
+        audioCurrentTime = 0
+        if !player.isPlaying {
+            player.enableRate = true
+            player.rate = Float(playbackSpeedMultiplier)
+            player.play()
+            isSpeaking = true
+            isPaused = false
+            startProgressTimer()
+        }
     }
 
     func seekAudio(to seconds: TimeInterval) {
@@ -142,10 +231,12 @@ final class SpeechService: NSObject, ObservableObject, AVSpeechSynthesizerDelega
             player.stop()
         }
         audioPlayer = nil
+        loadedAudioFileName = nil
         if synthesizer.isSpeaking || synthesizer.isPaused {
             synthesizer.stopSpeaking(at: .immediate)
         }
         isSpeaking = false
+        isPaused = false
         isPlayingBundledAudioFile = false
         audioCurrentTime = 0
         currentSpokenID = nil
@@ -155,6 +246,7 @@ final class SpeechService: NSObject, ObservableObject, AVSpeechSynthesizerDelega
     private func playNextInQueue(speedMultiplier: Double) {
         guard !queuedSegments.isEmpty else {
             isSpeaking = false
+            isPaused = false
             isPlayingBundledAudioFile = false
             currentSpokenID = nil
             currentTrackID = nil
@@ -164,6 +256,7 @@ final class SpeechService: NSObject, ObservableObject, AVSpeechSynthesizerDelega
         let next = queuedSegments.removeFirst()
         currentSpokenID = next.id
         isSpeaking = true
+        isPaused = false
 
         // 1. Check if a recorded `.mp3` / `.m4a` audio file exists for this item
         if let fileURL = resolveLocalAudioURL(fileName: next.audioFileName),
@@ -176,6 +269,7 @@ final class SpeechService: NSObject, ObservableObject, AVSpeechSynthesizerDelega
             player.prepareToPlay()
             player.play()
             self.audioPlayer = player
+            self.loadedAudioFileName = next.audioFileName
             self.isPlayingBundledAudioFile = true
             self.audioDuration = player.duration
             self.audioCurrentTime = player.currentTime
@@ -201,7 +295,7 @@ final class SpeechService: NSObject, ObservableObject, AVSpeechSynthesizerDelega
 
     private func startProgressTimer() {
         progressTimer?.invalidate()
-        progressTimer = Timer.scheduledTimer(withTimeInterval: 0.25, repeats: true) { [weak self] _ in
+        progressTimer = Timer.scheduledTimer(withTimeInterval: 0.2, repeats: true) { [weak self] _ in
             Task { @MainActor in
                 guard let self = self, let player = self.audioPlayer else { return }
                 self.audioCurrentTime = player.currentTime
@@ -220,7 +314,7 @@ final class SpeechService: NSObject, ObservableObject, AVSpeechSynthesizerDelega
                 self.playNextInQueue(speedMultiplier: self.playbackSpeedMultiplier)
             } else {
                 self.isSpeaking = false
-                self.isPlayingBundledAudioFile = false
+                self.isPaused = false
                 self.audioCurrentTime = 0
                 self.currentSpokenID = nil
                 self.currentTrackID = nil
@@ -236,6 +330,7 @@ final class SpeechService: NSObject, ObservableObject, AVSpeechSynthesizerDelega
                 self.playNextInQueue(speedMultiplier: self.playbackSpeedMultiplier)
             } else {
                 self.isSpeaking = false
+                self.isPaused = false
                 self.currentSpokenID = nil
                 self.currentTrackID = nil
             }
@@ -246,6 +341,7 @@ final class SpeechService: NSObject, ObservableObject, AVSpeechSynthesizerDelega
         Task { @MainActor in
             if self.queuedSegments.isEmpty {
                 self.isSpeaking = false
+                self.isPaused = false
                 self.currentSpokenID = nil
                 self.currentTrackID = nil
             }

@@ -133,6 +133,7 @@ struct OnboardingView: View {
                                     RoundedRectangle(cornerRadius: 16, style: .continuous)
                                         .stroke(draftLevel == level ? level.badgeColor : Color.clear, lineWidth: 2)
                                 )
+                                .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                             }
                             .buttonStyle(.plain)
                         }
@@ -172,6 +173,7 @@ struct OnboardingView: View {
                                     RoundedRectangle(cornerRadius: 14, style: .continuous)
                                         .stroke(draftGoal == goal ? Color(red: 0.16, green: 0.52, blue: 0.48) : Color.clear, lineWidth: 2)
                                 )
+                                .contentShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
                             }
                             .buttonStyle(.plain)
                         }
@@ -227,7 +229,9 @@ struct OnboardingView: View {
                         .frame(minHeight: 54)
                         .background(Color(red: 0.16, green: 0.52, blue: 0.48))
                         .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                     }
+                    .buttonStyle(.plain)
                     .padding(.top, 4)
                 }
                 .padding(20)
@@ -301,6 +305,7 @@ struct HomeDashboardView: View {
                                 RoundedRectangle(cornerRadius: 16, style: .continuous)
                                     .stroke(Color(red: 0.25, green: 0.38, blue: 0.68).opacity(0.35), lineWidth: 1.5)
                             )
+                            .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                         }
                         .buttonStyle(.plain)
                     }
@@ -354,7 +359,12 @@ struct HomeDashboardView: View {
                     } label: {
                         Image(systemName: "slider.horizontal.3")
                             .font(.body.weight(.semibold))
+                            .padding(8)
+                            .background(Color(.tertiarySystemFill))
+                            .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                            .contentShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
                     }
+                    .buttonStyle(.plain)
                     .accessibilityLabel("Learning Settings and Offline Packs")
                 }
             }
@@ -489,6 +499,7 @@ struct HomeDashboardView: View {
                         RoundedRectangle(cornerRadius: 16, style: .continuous)
                             .fill(Color(.secondarySystemGroupedBackground))
                     )
+                    .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                 }
                 .buttonStyle(.plain)
             }
@@ -678,7 +689,9 @@ struct LearnerSettingsSheet: View {
                         dismiss()
                     } label: {
                         Label("Re-open Welcome Onboarding Flow", systemImage: "arrow.counterclockwise")
+                            .contentShape(Rectangle())
                     }
+                    .buttonStyle(.plain)
                 }
             }
             .navigationTitle("Learner Settings")
@@ -689,6 +702,7 @@ struct LearnerSettingsSheet: View {
                         dismiss()
                     }
                     .fontWeight(.semibold)
+                    .buttonStyle(.plain)
                 }
             }
         }
