@@ -29,6 +29,12 @@ struct ContentView: View {
                         }
                         .tag(AppTab.home)
 
+                    ClassNotesHubView(store: store, speechService: speechService)
+                        .tabItem {
+                            Label(AppTab.classNotes.rawValue, systemImage: AppTab.classNotes.icon)
+                        }
+                        .tag(AppTab.classNotes)
+
                     ReadingHubView(store: store, speechService: speechService)
                         .tabItem {
                             Label(AppTab.reading.rawValue, systemImage: AppTab.reading.icon)

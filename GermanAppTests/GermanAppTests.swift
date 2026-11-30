@@ -77,4 +77,26 @@ final class GermanAppTests: XCTestCase {
         XCTAssertGreaterThanOrEqual(updatedState?.intervalDays ?? 0, 2)
         XCTAssertFalse(updatedState?.isDue ?? true)
     }
+
+    func testClassNotesByDateAndMP3TranscriptUpdate() {
+        let store = LearningStore(inMemoryDefaultsOnly: true)
+        XCTAssertGreaterThanOrEqual(store.classNotesByDate.count, 2, "Should seed Today's Class Note and previous class note")
+
+        let todayNote = store.classNotesByDate.first!
+        XCTAssertEqual(todayNote.dateISO, "2026-11-30")
+        XCTAssertEqual(todayNote.listeningSection.audioFileName, "10_erkundungen_b2_4A.mp3")
+        XCTAssertFalse(todayNote.readingPassage.paragraphs.isEmpty)
+        XCTAssertFalse(todayNote.quizQuestions.isEmpty)
+        XCTAssertFalse(todayNote.vocabularyItems.isEmpty)
+
+        // Verify saving the MP3 transcript later persists in SQLite
+        store.updateClassNoteTranscript(
+            sessionID: todayNote.id,
+            germanTranscript: "Hier ist das Transkript zu Erkundungen B2 Kapitel 4A.",
+            englishTranslation: "Here is the transcript for Erkundungen B2 Chapter 4A."
+        )
+
+        let reloaded = store.classNotesByDate.first(where: { $0.id == todayNote.id })
+        XCTAssertEqual(reloaded?.listeningSection.userTranscriptGerman, "Hier ist das Transkript zu Erkundungen B2 Kapitel 4A.")
+    }
 }

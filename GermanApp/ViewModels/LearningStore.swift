@@ -65,8 +65,9 @@ final class LearningStore: ObservableObject {
         didSet { saveState() }
     }
 
-    // MARK: - Live Database Vocabulary Cache
+    // MARK: - Live Database Vocabulary & Class Notes Cache
     @Published private(set) var allDatabaseVocabulary: [VocabularyItem] = []
+    @Published private(set) var classNotesByDate: [ClassNoteSession] = []
 
     // MARK: - Gentle Reminders
     @Published var remindersEnabled: Bool {
@@ -184,10 +185,28 @@ final class LearningStore: ObservableObject {
         }
 
         reloadDatabaseVocabulary()
+        reloadClassNotes()
     }
 
     func reloadDatabaseVocabulary() {
         allDatabaseVocabulary = database.fetchAllVocabulary()
+    }
+
+    func reloadClassNotes() {
+        classNotesByDate = database.fetchAllClassNotes()
+    }
+
+    func updateClassNoteTranscript(sessionID: String, germanTranscript: String, englishTranslation: String) {
+        guard var session = classNotesByDate.first(where: { $0.id == sessionID }) else { return }
+        session.listeningSection.userTranscriptGerman = germanTranscript
+        session.listeningSection.userTranslationEnglish = englishTranslation
+        database.upsertClassNoteSession(session)
+        reloadClassNotes()
+    }
+
+    func addOrUpdateClassNoteSession(_ session: ClassNoteSession) {
+        database.upsertClassNoteSession(session)
+        reloadClassNotes()
     }
 
     /// Adds a custom German word directly into the SQLite database and optionally enrolls it into Spaced Repetition.

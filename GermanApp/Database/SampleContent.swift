@@ -2134,6 +2134,425 @@ enum SampleContent {
         )
     ]
 
+    // MARK: - 5. Class Notes Arranged by Date (Including Today's Note with 10_erkundungen_b2_4A.mp3)
+
+    static let classNoteSessions: [ClassNoteSession] = [
+        // 1. TODAY'S CLASS NOTE (2026-11-30) — Erkundungen B2 Kapitel 4A
+        ClassNoteSession(
+            id: "classnote-2026-11-30",
+            dateISO: "2026-11-30",
+            displayDateLabel: "Today · 30 Nov 2026",
+            courseTitle: "Erkundungen B2 · Kapitel 4A",
+            subtitle: "Hörverstehen (Track 10), Lesetext, Wortschatz & Kurzquiz",
+            level: .b2,
+            teacherOrSourceTag: "Schubert-Verlag · Erkundungen B2 (4A)",
+            listeningSection: ClassNoteListeningSection(
+                title: "Hörtext 10: Erkundungen B2 – Kapitel 4A",
+                audioFileName: "10_erkundungen_b2_4A.mp3",
+                summaryNote: "Bundled MP3 audio from your Download folder (`10_erkundungen_b2_4A.mp3`). Listen at 0.75×–1.25× speed and add or edit your German transcript and English notes below anytime.",
+                userTranscriptGerman: "",
+                userTranslationEnglish: "",
+                comprehensionQuestions: [
+                    ListeningQuestion(
+                        id: "cn-10-q1",
+                        kind: .mainIdea,
+                        prompt: "Worüber sprechen die Personen in dieser Aufnahme hauptsächlich? (Main topic check after listening to Track 10)",
+                        sentenceWithBlank: nil,
+                        options: [
+                            "Über Erfahrungen, Meinungen und praktische Herausforderungen im Alltag / Beruf (Kapitel 4A)",
+                            "Über eine Flugbuchung am Schalter in Frankfurt",
+                            "Über eine dringende Reparatur in einer Autowerkstatt"
+                        ],
+                        correctAnswer: "Über Erfahrungen, Meinungen und praktische Herausforderungen im Alltag / Beruf (Kapitel 4A)",
+                        explanation: "Track 10 introduces the central listening topic of Erkundungen B2."
+                    ),
+                    ListeningQuestion(
+                        id: "cn-10-q2",
+                        kind: .fillInBlank,
+                        prompt: "Wähle das passende B2-Verb für eine begründete Stellungnahme im Unterricht:",
+                        sentenceWithBlank: "Meiner Ansicht nach sollte man beide Argumente sorgfältig ______.",
+                        options: ["abwägen", "umbuchen", "verlaufen", "abstellen"],
+                        correctAnswer: "abwägen",
+                        explanation: "'Argumente gegeneinander abwägen' (to weigh arguments against each other) is a core B2 discussion expression."
+                    )
+                ]
+            ),
+            readingPassage: ReadingPassage(
+                id: "cn-read-2026-11-30",
+                titleGerman: "Kapitel 4A Begleittext: Medien, Kommunikation und gesellschaftlicher Wandel",
+                titleEnglish: "Chapter 4A Companion Reading: Media, Communication, and Social Change",
+                level: .b2,
+                format: .article,
+                topic: "Erkundungen B2 · Kapitel 4A",
+                estimatedMinutes: 4,
+                summaryEnglish: "Class reading note summarizing how digital communication reshapes attention spans, reading habits, and interpersonal dialogue.",
+                paragraphs: [
+                    ReadingParagraph(
+                        id: "cn-p1",
+                        speaker: nil,
+                        germanText: "Im Unterricht haben wir heute besprochen, wie stark digitale Medien unseren Alltag prägen. Während Informationen heute jederzeit abrufbar sind, fällt es vielen Menschen schwerer, sich über längere Zeit hinweg auf einen anspruchsvollen Text zu konzentrieren.",
+                        englishTranslation: "In class today we discussed how strongly digital media shape our everyday lives. While information is now available at any time, many people find it harder to concentrate on a demanding text over an extended period."
+                    ),
+                    ReadingParagraph(
+                        id: "cn-p2",
+                        speaker: nil,
+                        germanText: "Dennoch bietet die Vernetzung enorme Vorteile: Fachwissen lässt sich schneller austauschen, und internationale Arbeitsgruppen können ohne großen Reiseaufwand zusammenarbeiten. Entscheidend ist ein bewusster Umgang mit der eigenen Aufmerksamkeit.",
+                        englishTranslation: "Nevertheless, connectivity offers enormous advantages: specialist knowledge can be exchanged faster, and international working groups can collaborate without major travel effort. What matters most is handling one's own attention mindfully."
+                    )
+                ],
+                glossary: [
+                    "prägen": WordGlossaryEntry(
+                        normalizedKey: "prägen",
+                        surfaceWord: "prägen",
+                        lemma: "prägen",
+                        partOfSpeech: "Verb",
+                        englishMeaning: "to shape, characterize, leave a mark on",
+                        article: nil,
+                        pluralForm: nil,
+                        verbForms: "prägt · prägte · hat geprägt",
+                        exampleGerman: "Neue Technologien prägen unsere heutige Arbeitswelt.",
+                        exampleEnglish: "New technologies shape our modern working world."
+                    ),
+                    "abrufbar": WordGlossaryEntry(
+                        normalizedKey: "abrufbar",
+                        surfaceWord: "abrufbar",
+                        lemma: "abrufbar",
+                        partOfSpeech: "Adjective",
+                        englishMeaning: "accessible, available on demand, retrievable",
+                        article: nil,
+                        pluralForm: nil,
+                        verbForms: nil,
+                        exampleGerman: "Alle Unterrichtsmaterialien sind jederzeit online abrufbar.",
+                        exampleEnglish: "All class materials are available online at any time."
+                    ),
+                    "anspruchsvollen": WordGlossaryEntry(
+                        normalizedKey: "anspruchsvollen",
+                        surfaceWord: "anspruchsvollen",
+                        lemma: "anspruchsvoll",
+                        partOfSpeech: "Adjective",
+                        englishMeaning: "demanding, challenging, sophisticated",
+                        article: nil,
+                        pluralForm: nil,
+                        verbForms: nil,
+                        exampleGerman: "Das ist ein sprachlich sehr anspruchsvoller Artikel.",
+                        exampleEnglish: "That is a linguistically very demanding article."
+                    ),
+                    "reiseaufwand": WordGlossaryEntry(
+                        normalizedKey: "reiseaufwand",
+                        surfaceWord: "Reiseaufwand",
+                        lemma: "der Reiseaufwand",
+                        partOfSpeech: "Noun",
+                        englishMeaning: "travel effort, travel expense/time",
+                        article: "der",
+                        pluralForm: "no plural",
+                        verbForms: nil,
+                        exampleGerman: "Durch Videokonferenzen hat sich unser Reiseaufwand halbiert.",
+                        exampleEnglish: "Through video conferences our travel effort has been cut in half."
+                    ),
+                    "aufmerksamkeit": WordGlossaryEntry(
+                        normalizedKey: "aufmerksamkeit",
+                        surfaceWord: "Aufmerksamkeit",
+                        lemma: "die Aufmerksamkeit",
+                        partOfSpeech: "Noun",
+                        englishMeaning: "attention, mindfulness, attentiveness",
+                        article: "die",
+                        pluralForm: "die Aufmerksamkeiten",
+                        verbForms: nil,
+                        exampleGerman: "Ich danke Ihnen herzlich für Ihre Aufmerksamkeit.",
+                        exampleEnglish: "I thank you sincerely for your attention."
+                    )
+                ],
+                questions: [
+                    ReadingComprehensionQuestion(
+                        id: "cn-rq1",
+                        prompt: "What challenge of constant digital information availability is mentioned in paragraph 1?",
+                        options: [
+                            "Many people find it harder to focus on a demanding text for a long period",
+                            "Printed books are no longer sold in German bookstores",
+                            "Universities banned digital libraries"
+                        ],
+                        correctIndex: 0,
+                        explanation: "Paragraph 1 notes: 'fällt es vielen Menschen schwerer, sich über längere Zeit hinweg auf einen anspruchsvollen Text zu konzentrieren'."
+                    ),
+                    ReadingComprehensionQuestion(
+                        id: "cn-rq2",
+                        prompt: "What conclusion does the second paragraph draw?",
+                        options: [
+                            "Mindful handling of one's own attention ('ein bewusster Umgang mit der eigenen Aufmerksamkeit') is crucial",
+                            "International teams should avoid online collaboration",
+                            "Travel expenses have doubled due to digital media"
+                        ],
+                        correctIndex: 0,
+                        explanation: "The final sentence emphasizes 'Entscheidend ist ein bewusster Umgang mit der eigenen Aufmerksamkeit'."
+                    )
+                ],
+                sourceStatus: .bundledOffline
+            ),
+            quizQuestions: [
+                QuizQuestion(
+                    id: "cn-quiz-1",
+                    skill: .grammar,
+                    level: .b2,
+                    type: .multipleChoice,
+                    prompt: "Wähle die richtige B2-Passiversatzform mit 'sich lassen': „Fachwissen kann schneller ausgetauscht werden.“",
+                    contextGerman: "Fachwissen ______ schneller austauschen.",
+                    options: ["lässt sich", "wird sich", "hat sich", "macht sich"],
+                    correctOption: "lässt sich",
+                    optionExplanations: [
+                        "lässt sich": "Correct! 'etwas lässt sich + Infinitiv' is a high-frequency B2 alternative to the passive with 'können' (can be exchanged).",
+                        "wird sich": "Incorrect: 'wird' forms the standard passive with Partizip II ('wird ausgetauscht'), not with an infinitive and 'sich'.",
+                        "hat sich": "Incorrect: 'hat sich' requires Partizip II for past tense.",
+                        "macht sich": "Incorrect: 'macht sich' does not form a passive replacement."
+                    ],
+                    matchingPairs: [],
+                    scrambledTokens: [],
+                    correctOrderedSentence: "",
+                    generalExplanation: "In Erkundungen B2, 'sich lassen + Infinitiv' and 'sein + Adjektiv auf -bar' (e.g., abrufbar sein) are key passive alternatives.",
+                    grammarRuleTag: "Passiversatzformen (sich lassen / -bar)"
+                ),
+                QuizQuestion(
+                    id: "cn-quiz-2",
+                    skill: .vocabulary,
+                    level: .b2,
+                    type: .matching,
+                    prompt: "Ordne den Wortschatz aus der heutigen Stunde (Erkundungen B2 · 4A) den englischen Bedeutungen zu:",
+                    contextGerman: nil,
+                    options: [],
+                    correctOption: "",
+                    optionExplanations: [:],
+                    matchingPairs: [
+                        MatchingPair(german: "abrufbar", english: "available on demand"),
+                        MatchingPair(german: "anspruchsvoll", english: "demanding / challenging"),
+                        MatchingPair(german: "prägen", english: "to shape / characterize"),
+                        MatchingPair(german: "abwägen", english: "to weigh / balance (arguments)")
+                    ],
+                    scrambledTokens: [],
+                    correctOrderedSentence: "",
+                    generalExplanation: "Adjectives ending in '-bar' (abrufbar, machbar, lösbar) express that something can be done.",
+                    grammarRuleTag: "Kapitel 4A Kernwortschatz"
+                ),
+                QuizQuestion(
+                    id: "cn-quiz-3",
+                    skill: .grammar,
+                    level: .b2,
+                    type: .sentenceOrdering,
+                    prompt: "Bilde den Satz aus der heutigen Unterrichtsnotiz:",
+                    contextGerman: "English: Specialist knowledge can be exchanged faster today.",
+                    options: [],
+                    correctOption: "",
+                    optionExplanations: [:],
+                    matchingPairs: [],
+                    scrambledTokens: ["Fachwissen", "lässt", "sich", "heute", "schneller", "austauschen."],
+                    correctOrderedSentence: "Fachwissen lässt sich heute schneller austauschen.",
+                    generalExplanation: "The conjugated verb 'lässt' stands in position 2, followed by the reflexive pronoun 'sich', and the infinitive 'austauschen' at the end.",
+                    grammarRuleTag: "Wortstellung mit 'sich lassen'"
+                )
+            ],
+            vocabularyItems: [
+                VocabularyItem(
+                    id: "cn-voc-1",
+                    germanTerm: "prägen",
+                    englishMeaning: "to shape, characterize, leave a mark on",
+                    level: .b2,
+                    topic: .dailyLife,
+                    partOfSpeech: .verb,
+                    article: nil,
+                    pluralForm: nil,
+                    infinitive: "prägen",
+                    commonVerbForms: "prägt · prägte · hat geprägt",
+                    grammarNote: "Transitive verb (+ Akkusativ); Partizip I/II as adjective: prägend / geprägt von",
+                    exampleGerman: "Digitale Medien prägen unseren heutigen Alltag stärker als je zuvor.",
+                    exampleEnglish: "Digital media shape our everyday lives today more strongly than ever before.",
+                    phoneticHint: "PRAY-gen"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-2",
+                    germanTerm: "abwägen",
+                    englishMeaning: "to weigh up, balance (pros and cons)",
+                    level: .b2,
+                    topic: .work,
+                    partOfSpeech: .verb,
+                    article: nil,
+                    pluralForm: nil,
+                    infinitive: "abwägen",
+                    commonVerbForms: "wägt ab · wog ab · hat abgewogen",
+                    grammarNote: "Separable verb: Vor- und Nachteile gegeneinander abwägen",
+                    exampleGerman: "Vor einer wichtigen Entscheidung sollte man alle Vor- und Nachteile sorgfältig abwägen.",
+                    exampleEnglish: "Before an important decision, one should carefully weigh all pros and cons.",
+                    phoneticHint: "AP-vay-gen"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-3",
+                    germanTerm: "die Aufmerksamkeit",
+                    englishMeaning: "attention, attentiveness",
+                    level: .b2,
+                    topic: .health,
+                    partOfSpeech: .noun,
+                    article: "die",
+                    pluralForm: "die Aufmerksamkeiten",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "Aufmerksamkeit schenken (+ Dat.) = to pay attention to",
+                    exampleGerman: "Entscheidend ist ein bewusster Umgang mit der eigenen Aufmerksamkeit.",
+                    exampleEnglish: "What is decisive is handling one's own attention mindfully.",
+                    phoneticHint: "OWF-merk-zam-kait"
+                ),
+                VocabularyItem(
+                    id: "cn-voc-4",
+                    germanTerm: "anspruchsvoll",
+                    englishMeaning: "demanding, challenging, sophisticated",
+                    level: .b2,
+                    topic: .work,
+                    partOfSpeech: .adjective,
+                    article: nil,
+                    pluralForm: nil,
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "Derived from 'der Anspruch' (claim / standard / demand)",
+                    exampleGerman: "In Kapitel 4A bearbeiten wir einen sprachlich anspruchsvollen Hörtext.",
+                    exampleEnglish: "In Chapter 4A we are working on a linguistically demanding listening text.",
+                    phoneticHint: "AN-shprookhs-fol"
+                )
+            ]
+        ),
+
+        // 2. PREVIOUS CLASS NOTE SAMPLE (2026-11-27) — Erkundungen B2 Kapitel 3B
+        ClassNoteSession(
+            id: "classnote-2026-11-27",
+            dateISO: "2026-11-27",
+            displayDateLabel: "27 Nov 2026",
+            courseTitle: "Erkundungen B2 · Kapitel 3B",
+            subtitle: "Bewerbungsgespräch, Konjunktiv II der Vergangenheit & Redemittel",
+            level: .b2,
+            teacherOrSourceTag: "Unterrichtsnotiz · Kapitel 3B",
+            listeningSection: ClassNoteListeningSection(
+                title: "Hörnotiz: Rückblick auf ein Vorstellungsgespräch",
+                audioFileName: "",
+                summaryNote: "Uses on-device German synthesis (or attach an MP3 filename). Focuses on expressing retrospective wishes with 'hätte ... sollen'.",
+                userTranscriptGerman: "„Im Nachhinein hätte ich mich noch genauer über die internationalen Standorte der Firma informieren sollen. Trotzdem lief das Gespräch mit der Personalabteilung sehr konstruktiv.“",
+                userTranslationEnglish: "'In hindsight, I should have informed myself even more thoroughly about the company's international locations. Nevertheless, the conversation with the HR department went very constructively.'",
+                comprehensionQuestions: [
+                    ListeningQuestion(
+                        id: "cn-27-q1",
+                        kind: .mainIdea,
+                        prompt: "What does the speaker wish they had done differently before the interview?",
+                        sentenceWithBlank: nil,
+                        options: [
+                            "Researched the company's international locations more thoroughly",
+                            "Arrived two hours earlier at reception",
+                            "Declined the invitation from HR"
+                        ],
+                        correctAnswer: "Researched the company's international locations more thoroughly",
+                        explanation: "'hätte ich mich noch genauer über die internationalen Standorte ... informieren sollen' expresses retrospective regret/advice."
+                    )
+                ]
+            ),
+            readingPassage: ReadingPassage(
+                id: "cn-read-2026-11-27",
+                titleGerman: "Kapitel 3B Notiz: Erfolgreich verhandeln im Beruf",
+                titleEnglish: "Chapter 3B Note: Negotiating Successfully at Work",
+                level: .b2,
+                format: .article,
+                topic: "Work & Career",
+                estimatedMinutes: 3,
+                summaryEnglish: "Class summary on how to structure arguments politely in professional meetings.",
+                paragraphs: [
+                    ReadingParagraph(
+                        id: "cn27-p1",
+                        speaker: nil,
+                        germanText: "Wer in einer Verhandlung überzeugen möchte, sollte nicht nur eigene Forderungen stellen, sondern auch den Nutzen für das gesamte Team hervorheben.",
+                        englishTranslation: "Anyone who wants to be convincing in a negotiation should not only make their own demands, but also highlight the benefit for the entire team."
+                    )
+                ],
+                glossary: [
+                    "hervorheben": WordGlossaryEntry(
+                        normalizedKey: "hervorheben",
+                        surfaceWord: "hervorheben",
+                        lemma: "hervorheben",
+                        partOfSpeech: "Verb",
+                        englishMeaning: "to emphasize, highlight, stress",
+                        article: nil,
+                        pluralForm: nil,
+                        verbForms: "hebt hervor · hob hervor · hat hervorgehoben",
+                        exampleGerman: "Die Projektleiterin hob die gute Zusammenarbeit im Team hervor.",
+                        exampleEnglish: "The project manager highlighted the good cooperation within the team."
+                    )
+                ],
+                questions: [
+                    ReadingComprehensionQuestion(
+                        id: "cn27-rq1",
+                        prompt: "What makes a workplace negotiation more convincing according to the note?",
+                        options: [
+                            "Highlighting the benefit for the entire team ('den Nutzen für das gesamte Team hervorheben')",
+                            "Refusing every compromise",
+                            "Speaking only in short commands"
+                        ],
+                        correctIndex: 0,
+                        explanation: "The note advises highlighting the benefit for the whole team in addition to one's own requests."
+                    )
+                ],
+                sourceStatus: .bundledOffline
+            ),
+            quizQuestions: [
+                QuizQuestion(
+                    id: "cn27-quiz-1",
+                    skill: .grammar,
+                    level: .b2,
+                    type: .fillInBlank,
+                    prompt: "Ergänze den Konjunktiv II der Vergangenheit mit Modalverb:",
+                    contextGerman: "Im Nachhinein ______ ich mich genauer über die Firma informieren sollen.",
+                    options: ["hätte", "würde", "wäre", "hatte"],
+                    correctOption: "hätte",
+                    optionExplanations: [
+                        "hätte": "Correct! Retrospective modal constructions in Konjunktiv II use 'hätte + Infinitiv + Modalverb im Infinitiv' ('hätte ... informieren sollen').",
+                        "würde": "Incorrect: 'würde' is not used with the double-infinitive past modal construction.",
+                        "wäre": "Incorrect: 'sollen' and 'informieren' form their perfect tense with 'haben' ('hätte'), not 'sein'.",
+                        "hatte": "Incorrect: 'hatte' is indicative past (Plusquamperfekt), whereas unreal retrospective regret requires 'hätte'."
+                    ],
+                    matchingPairs: [],
+                    scrambledTokens: [],
+                    correctOrderedSentence: "",
+                    generalExplanation: "To say 'I should have done X' in German, use: Ich hätte X machen sollen.",
+                    grammarRuleTag: "Konjunktiv II der Vergangenheit mit Modalverben"
+                )
+            ],
+            vocabularyItems: [
+                VocabularyItem(
+                    id: "cn27-voc-1",
+                    germanTerm: "hervorheben",
+                    englishMeaning: "to highlight, emphasize",
+                    level: .b2,
+                    topic: .work,
+                    partOfSpeech: .verb,
+                    article: nil,
+                    pluralForm: nil,
+                    infinitive: "hervorheben",
+                    commonVerbForms: "hebt hervor · hob hervor · hat hervorgehoben",
+                    grammarNote: "Separable strong verb (+ Akkusativ)",
+                    exampleGerman: "Im Vorstellungsgespräch solltest du deine praktischen Erfahrungen hervorheben.",
+                    exampleEnglish: "In the job interview you should highlight your practical experience.",
+                    phoneticHint: "her-FOR-hay-ben"
+                ),
+                VocabularyItem(
+                    id: "cn27-voc-2",
+                    germanTerm: "im Nachhinein",
+                    englishMeaning: "in hindsight, retrospectively, afterwards",
+                    level: .b2,
+                    topic: .dailyLife,
+                    partOfSpeech: .phrase,
+                    article: nil,
+                    pluralForm: nil,
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "Often paired with Konjunktiv II der Vergangenheit",
+                    exampleGerman: "Im Nachhinein erwies sich die Entscheidung als völlig richtig.",
+                    exampleEnglish: "In hindsight, the decision turned out to be completely right.",
+                    phoneticHint: "im NAKH-hi-nain"
+                )
+            ]
+        )
+    ]
+
     // MARK: - Word Lookup Helper (Across Passage Glossaries, SQLite/Sample Vocabulary, and Fallback Dictionary)
 
     static func lookupWord(_ rawWord: String, in passage: ReadingPassage? = nil) -> WordGlossaryEntry {

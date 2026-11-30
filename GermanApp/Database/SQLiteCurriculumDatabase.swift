@@ -36,6 +36,7 @@ final class SQLiteCurriculumDatabase {
         openDatabase()
         createTables()
         seedBundledVocabularyIfNeeded()
+        seedBundledClassNotesIfNeeded()
     }
 
     private func openDatabase() {
@@ -79,8 +80,18 @@ final class SQLiteCurriculumDatabase {
         );
         """
 
+        let createClassNotesTableSQL = """
+        CREATE TABLE IF NOT EXISTS class_note_sessions (
+            id TEXT PRIMARY KEY,
+            date_iso TEXT NOT NULL,
+            payload_json TEXT NOT NULL
+        );
+        CREATE INDEX IF NOT EXISTS idx_classnotes_date ON class_note_sessions(date_iso DESC);
+        """
+
         executeRawSQL(createVocabTableSQL)
         executeRawSQL(createSRSTableSQL)
+        executeRawSQL(createClassNotesTableSQL)
     }
 
     private func executeRawSQL(_ sql: String) {
@@ -297,6 +308,64 @@ final class SQLiteCurriculumDatabase {
             upsertVocabularyItem(item, isUserCreated: true)
         }
         return decoded.count
+    }
+
+    // MARK: - Class Notes CRUD (Ordered by Date Descending)
+
+    func seedBundledClassNotesIfNeeded() {
+        let existing = fetchAllClassNotes()
+        let existingByID = Dictionary(uniqueKeysWithValues: existing.map { ($0.id, $0) })
+        for var session in SampleContent.classNoteSessions {
+            if let old = existingByID[session.id] {
+                // Preserve any user-typed German transcript or English notes while syncing updated audio filenames/metadata
+                if !old.listeningSection.userTranscriptGerman.isEmpty {
+                    session.listeningSection.userTranscriptGerman = old.listeningSection.userTranscriptGerman
+                }
+                if !old.listeningSection.userTranslationEnglish.isEmpty {
+                    session.listeningSection.userTranslationEnglish = old.listeningSection.userTranslationEnglish
+                }
+            }
+            upsertClassNoteSession(session)
+        }
+    }
+
+    func upsertClassNoteSession(_ session: ClassNoteSession) {
+        guard let encoded = try? JSONEncoder().encode(session),
+              let jsonString = String(data: encoded, encoding: .utf8) else { return }
+
+        let sql = """
+        INSERT INTO class_note_sessions (id, date_iso, payload_json)
+        VALUES (?, ?, ?)
+        ON CONFLICT(id) DO UPDATE SET
+            date_iso = excluded.date_iso,
+            payload_json = excluded.payload_json;
+        """
+
+        var stmt: OpaquePointer? = nil
+        guard sqlite3_prepare_v2(db, sql, -1, &stmt, nil) == SQLITE_OK else { return }
+        defer { sqlite3_finalize(stmt) }
+
+        bindText(stmt, index: 1, value: session.id)
+        bindText(stmt, index: 2, value: session.dateISO)
+        bindText(stmt, index: 3, value: jsonString)
+        sqlite3_step(stmt)
+    }
+
+    func fetchAllClassNotes() -> [ClassNoteSession] {
+        let sql = "SELECT payload_json FROM class_note_sessions ORDER BY date_iso DESC;"
+        var stmt: OpaquePointer? = nil
+        guard sqlite3_prepare_v2(db, sql, -1, &stmt, nil) == SQLITE_OK else { return [] }
+        defer { sqlite3_finalize(stmt) }
+
+        var sessions: [ClassNoteSession] = []
+        while sqlite3_step(stmt) == SQLITE_ROW {
+            let jsonStr = columnText(stmt, index: 0)
+            if let data = jsonStr.data(using: .utf8),
+               let decoded = try? JSONDecoder().decode(ClassNoteSession.self, from: data) {
+                sessions.append(decoded)
+            }
+        }
+        return sessions
     }
 
     // MARK: - SQLite Parameter Binding Helpers

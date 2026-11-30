@@ -372,6 +372,60 @@ struct QuizAttemptRecord: Identifiable, Codable, Hashable {
     }
 }
 
+// MARK: - 5. Class Notes (Arranged by Date with Listening, Reading, Quiz, and Vocabulary Sections)
+
+enum ClassNoteTopicTab: String, CaseIterable, Identifiable {
+    case listening = "Listening"
+    case reading = "Reading"
+    case quiz = "Quiz"
+    case vocabulary = "Vocabulary"
+
+    var id: String { rawValue }
+
+    var icon: String {
+        switch self {
+        case .listening: return "headphones"
+        case .reading: return "book.pages.fill"
+        case .quiz: return "checkmark.seal.fill"
+        case .vocabulary: return "character.book.closed.fill"
+        }
+    }
+
+    var tint: Color {
+        switch self {
+        case .listening: return SkillCategory.listening.tintColor
+        case .reading: return SkillCategory.reading.tintColor
+        case .quiz: return SkillCategory.grammar.tintColor
+        case .vocabulary: return SkillCategory.vocabulary.tintColor
+        }
+    }
+}
+
+struct ClassNoteListeningSection: Codable, Hashable {
+    var title: String
+    var audioFileName: String
+    var summaryNote: String
+    var userTranscriptGerman: String
+    var userTranslationEnglish: String
+    var comprehensionQuestions: [ListeningQuestion]
+}
+
+struct ClassNoteSession: Identifiable, Codable, Hashable {
+    let id: String
+    var dateISO: String             // e.g. "2026-11-30"
+    var displayDateLabel: String    // e.g. "Today · 30 Nov 2026"
+    var courseTitle: String         // e.g. "Erkundungen B2 · Kapitel 4A"
+    var subtitle: String
+    var level: CEFRLevel
+    var teacherOrSourceTag: String
+
+    // 4 Topics inside each Class Note Date Page:
+    var listeningSection: ClassNoteListeningSection
+    var readingPassage: ReadingPassage
+    var quizQuestions: [QuizQuestion]
+    var vocabularyItems: [VocabularyItem]
+}
+
 // MARK: - Daily Plan Task & Tabs
 
 struct DailyPlanTask: Identifiable, Hashable {
@@ -387,6 +441,7 @@ struct DailyPlanTask: Identifiable, Hashable {
 
 enum AppTab: String, CaseIterable, Identifiable {
     case home = "Today"
+    case classNotes = "Class Notes"
     case reading = "Reading"
     case vocabulary = "Vocab"
     case listening = "Listening"
@@ -397,6 +452,7 @@ enum AppTab: String, CaseIterable, Identifiable {
     var icon: String {
         switch self {
         case .home: return "sun.max.fill"
+        case .classNotes: return "calendar.day.timeline.left"
         case .reading: return "book.pages.fill"
         case .vocabulary: return "character.book.closed.fill"
         case .listening: return "headphones"

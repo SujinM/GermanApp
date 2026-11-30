@@ -255,6 +255,56 @@ struct HomeDashboardView: View {
                     // Top Greeting & Level/Goal Summary Card
                     dailySummaryCard
 
+                    // Quick Launch Banner for Today's Class Note (30 Nov 2026 · Erkundungen B2 4A)
+                    if let todayNote = store.classNotesByDate.first {
+                        Button {
+                            store.activeTab = .classNotes
+                        } label: {
+                            HStack(spacing: 14) {
+                                Image(systemName: "calendar.day.timeline.left")
+                                    .font(.title2)
+                                    .foregroundStyle(.white)
+                                    .frame(width: 46, height: 46)
+                                    .background(Color(red: 0.25, green: 0.38, blue: 0.68))
+                                    .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+
+                                VStack(alignment: .leading, spacing: 3) {
+                                    HStack(spacing: 6) {
+                                        Text(todayNote.displayDateLabel)
+                                            .font(.caption.weight(.bold))
+                                            .foregroundStyle(Color(red: 0.25, green: 0.38, blue: 0.68))
+                                        Text("· MP3 Ready")
+                                            .font(.caption.weight(.semibold))
+                                            .foregroundStyle(.secondary)
+                                    }
+                                    Text("Class Notes: \(todayNote.courseTitle)")
+                                        .font(.subheadline.weight(.bold))
+                                        .foregroundStyle(.primary)
+                                    Text("Tap to open Listening (\(todayNote.listeningSection.audioFileName)), Reading, Quiz & Vocab")
+                                        .font(.caption)
+                                        .foregroundStyle(.secondary)
+                                        .multilineTextAlignment(.leading)
+                                }
+
+                                Spacer()
+
+                                Image(systemName: "chevron.right")
+                                    .font(.caption.weight(.bold))
+                                    .foregroundStyle(.secondary)
+                            }
+                            .padding(14)
+                            .background(
+                                RoundedRectangle(cornerRadius: 16, style: .continuous)
+                                    .fill(Color(.secondarySystemGroupedBackground))
+                            )
+                            .overlay(
+                                RoundedRectangle(cornerRadius: 16, style: .continuous)
+                                    .stroke(Color(red: 0.25, green: 0.38, blue: 0.68).opacity(0.35), lineWidth: 1.5)
+                            )
+                        }
+                        .buttonStyle(.plain)
+                    }
+
                     // Today's Personalized Learning Plan
                     dailyLearningPlanSection
 
