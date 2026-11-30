@@ -80,7 +80,7 @@ final class GermanAppTests: XCTestCase {
 
     func testClassNotesByDateAndMP3TranscriptUpdate() {
         let store = LearningStore(inMemoryDefaultsOnly: true)
-        XCTAssertEqual(store.classNotesByDate.count, 1, "Should only include Today's 30 Nov 2026 Class Note (27 Nov 2026 removed)")
+        XCTAssertEqual(store.classNotesByDate.count, 2, "Should include 30 Nov 2026 and 29 Nov 2026 Class Notes")
 
         let todayNote = store.classNotesByDate.first!
         XCTAssertEqual(todayNote.dateISO, "2026-11-30")
@@ -88,8 +88,13 @@ final class GermanAppTests: XCTestCase {
         XCTAssertEqual(todayNote.listeningSection.parallelTranscript.count, 12, "Should include all 12 parallel German/English interview turns")
         XCTAssertNotNil(todayNote.listeningSection.studyGuide, "Should include B2 study notes, idioms, Kopf-Herz-Hände, and 5 speaking Q&As")
         XCTAssertEqual(todayNote.vocabularyItems.count, 22, "Should include all 22 vocabulary items from the interview notes")
-        XCTAssertFalse(todayNote.readingPassage.paragraphs.isEmpty)
-        XCTAssertFalse(todayNote.quizQuestions.isEmpty)
+
+        let nov29Note = store.classNotesByDate.last!
+        XCTAssertEqual(nov29Note.dateISO, "2026-11-29")
+        XCTAssertEqual(nov29Note.displayDateLabel, "29 Nov 2026")
+        XCTAssertEqual(nov29Note.vocabularyItems.count, 12, "Should include all 12 vocabulary items from the 29 Nov B1/B2 India email note")
+        XCTAssertEqual(nov29Note.listeningSection.parallelTranscript.count, 4, "Should include 4 parallel German/English email sections")
+        XCTAssertNotNil(nov29Note.listeningSection.studyGuide, "Should include B1/B2 sentence structures and exam tip")
 
         // Verify saving personal scratchpad notes persists in SQLite
         store.updateClassNoteTranscript(

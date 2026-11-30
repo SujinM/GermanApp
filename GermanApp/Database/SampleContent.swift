@@ -3098,6 +3098,630 @@ enum SampleContent {
                     phoneticHint: "beh-DÜRF-nis-seh"
                 )
             ]
+        ),
+
+        // 2. 29 NOV 2026 CLASS NOTE — B1/B2 German E-Mail: Tipps zum Leben und Arbeiten in Indien (~150 Wörter)
+        ClassNoteSession(
+            id: "classnote-2026-11-29",
+            dateISO: "2026-11-29",
+            displayDateLabel: "29 Nov 2026",
+            courseTitle: "B1/B2 E-Mail: Leben und Arbeiten in Indien",
+            subtitle: "Muster-E-Mail (ca. 150 Wörter), Redemittel, Konnektoren & Wortschatz",
+            level: .b1,
+            teacherOrSourceTag: "Schriftlicher Ausdruck · B1/B2 E-Mail (~150 Wörter)",
+            listeningSection: ClassNoteListeningSection(
+                title: "B1/B2 E-Mail: Tipps für eine neue Stelle in Indien",
+                audioFileName: "",
+                summaryNote: "Compare the complete B1/B2 German email and English translation paragraph-by-paragraph, or tap Play to listen to the German email with on-device speech synthesis.",
+                parallelTranscript: [
+                    ParallelTranscriptPair(
+                        id: "nov29-turn-1",
+                        turnNumber: 1,
+                        speakerGerman: "Anrede & Einleitung",
+                        speakerEnglish: "Greeting & Introduction",
+                        germanParagraphs: [
+                            "Liebe/r [Name],",
+                            "es freut mich sehr, dass du eine Stelle in Indien gefunden hast. Ich finde es toll, dass du für ein paar Jahre in meinem Heimatland leben und arbeiten möchtest. Gerne gebe ich dir ein paar Tipps."
+                        ],
+                        englishParagraphs: [
+                            "Dear [Name],",
+                            "I'm very happy that you have found a job in India. I think it's great that you want to live and work in my home country for a few years. I'd be happy to give you some tips."
+                        ]
+                    ),
+                    ParallelTranscriptPair(
+                        id: "nov29-turn-2",
+                        turnNumber: 2,
+                        speakerGerman: "Vorbereitung (Visum & Kosten)",
+                        speakerEnglish: "Preparation (Visa & Costs)",
+                        germanParagraphs: [
+                            "Zunächst solltest du dich rechtzeitig um ein Visum und eine Krankenversicherung kümmern. Außerdem wäre es sinnvoll, dich über die Lebenshaltungskosten und die Kultur zu informieren."
+                        ],
+                        englishParagraphs: [
+                            "First, you should take care of your visa and health insurance in good time. It would also be useful to learn about the cost of living and the culture."
+                        ]
+                    ),
+                    ParallelTranscriptPair(
+                        id: "nov29-turn-3",
+                        turnNumber: 3,
+                        speakerGerman: "Wohnung, Alltag & Verkehr",
+                        speakerEnglish: "Housing, Daily Life & Traffic",
+                        germanParagraphs: [
+                            "Bei der Wohnungssuche empfehle ich dir, eine Wohnung in der Nähe deines Arbeitsplatzes zu suchen. So kannst du viel Zeit sparen.",
+                            "Zum Einkaufen gibt es sowohl große Supermärkte als auch kleine Geschäfte. Das Essen in Restaurants ist meistens günstiger als in Deutschland.",
+                            "Allerdings solltest du vorsichtig mit dem Straßenverkehr sein, da er oft sehr chaotisch ist. Öffentliche Verkehrsmittel wie Busse und Züge sind preiswert."
+                        ],
+                        englishParagraphs: [
+                            "When looking for an apartment, I recommend finding one close to your workplace. This way, you can save a lot of time.",
+                            "For shopping, there are both large supermarkets and small shops. Eating in restaurants is usually cheaper than in Germany.",
+                            "However, you should be careful with the traffic because it is often very chaotic. Public transport such as buses and trains is inexpensive."
+                        ]
+                    ),
+                    ParallelTranscriptPair(
+                        id: "nov29-turn-4",
+                        turnNumber: 4,
+                        speakerGerman: "Kontakte, Arbeitsplatz & Schluss",
+                        speakerEnglish: "Contacts, Workplace & Closing",
+                        germanParagraphs: [
+                            "Um neue Kontakte zu knüpfen, kannst du Kollegen treffen oder an Freizeitaktivitäten teilnehmen. Am Arbeitsplatz sind Pünktlichkeit, Respekt und Teamarbeit wichtig.",
+                            "Ich hoffe, meine Tipps helfen dir. Wenn du noch Fragen hast, kannst du mich jederzeit fragen.",
+                            "Viele Grüße\n[Dein Name]"
+                        ],
+                        englishParagraphs: [
+                            "To make new contacts, you can meet colleagues or participate in leisure activities. At work, punctuality, respect and teamwork are important.",
+                            "I hope my tips help you. If you have any questions, you can ask me anytime.",
+                            "Best wishes,\n[Your Name]"
+                        ]
+                    )
+                ],
+                studyGuide: ClassNoteStudyGuide(
+                    summaryTitle: "B1/B2 Writing Task Breakdown & Exam Tip",
+                    summaryPoints: [
+                        "1. Einleitung: Freude ausdrücken & Hilfe anbieten (es freut mich sehr, dass … / Gerne gebe ich dir ein paar Tipps).",
+                        "2. Vorbereitung: Visum, Krankenversicherung, Lebenshaltungskosten & Kultur (Zunächst solltest du … / Außerdem wäre es sinnvoll …).",
+                        "3. Wohnen & Alltag: Wohnung in der Nähe des Arbeitsplatzes, Einkaufen (sowohl … als auch), Restaurants & Straßenverkehr.",
+                        "4. Soziales & Beruf: Kontakte knüpfen (Um … zu …), Pünktlichkeit, Respekt & Teamarbeit.",
+                        "5. Schluss & Grußformel: Hilfsangebot & Viele Grüße."
+                    ],
+                    summaryConclusion: "Exam tip: For this type of B1/B2 writing task, remember to cover all the points mentioned in the question, use connectors (zunächst, außerdem, allerdings, deshalb) and finish with an appropriate greeting.",
+                    keyExpressions: [
+                        ClassNoteExpressionNote(
+                            germanExpression: "Zunächst solltest du ...",
+                            englishMeaning: "First, you should ...",
+                            exampleGerman: "Zunächst solltest du dich rechtzeitig um ein Visum und eine Krankenversicherung kümmern.",
+                            exampleEnglish: "First, you should take care of your visa and health insurance in good time."
+                        ),
+                        ClassNoteExpressionNote(
+                            germanExpression: "Außerdem wäre es sinnvoll, ... zu ...",
+                            englishMeaning: "Furthermore, it would be sensible / useful to ...",
+                            exampleGerman: "Außerdem wäre es sinnvoll, dich über die Lebenshaltungskosten und die Kultur zu informieren.",
+                            exampleEnglish: "It would also be useful to learn about the cost of living and the culture."
+                        ),
+                        ClassNoteExpressionNote(
+                            germanExpression: "Ich empfehle dir, ... zu ...",
+                            englishMeaning: "I recommend that you ...",
+                            exampleGerman: "Bei der Wohnungssuche empfehle ich dir, eine Wohnung in der Nähe deines Arbeitsplatzes zu suchen.",
+                            exampleEnglish: "When looking for an apartment, I recommend finding one close to your workplace."
+                        ),
+                        ClassNoteExpressionNote(
+                            germanExpression: "Allerdings solltest du beachten, dass ... / vorsichtig sein",
+                            englishMeaning: "However, you should bear in mind that ... / be careful",
+                            exampleGerman: "Allerdings solltest du vorsichtig mit dem Straßenverkehr sein, da er oft sehr chaotisch ist.",
+                            exampleEnglish: "However, you should be careful with the traffic because it is often very chaotic."
+                        ),
+                        ClassNoteExpressionNote(
+                            germanExpression: "Um neue Kontakte zu knüpfen, kannst du ...",
+                            englishMeaning: "To make new contacts, you can ...",
+                            exampleGerman: "Um neue Kontakte zu knüpfen, kannst du Kollegen treffen oder an Freizeitaktivitäten teilnehmen.",
+                            exampleEnglish: "To make new contacts, you can meet colleagues or participate in leisure activities."
+                        )
+                    ],
+                    competenceLevels: [
+                        InterculturalCompetenceLevel(
+                            emoji: "✉️",
+                            symbolTitle: "1. Struktur & Leitpunkte (Content Points)",
+                            descriptionEnglish: "Address every prompt bullet point in clear paragraphs (~150 words) with an appropriate greeting and sign-off.",
+                            exampleEnglish: "Liebe/r [Name] ... Viele Grüße [Dein Name]"
+                        ),
+                        InterculturalCompetenceLevel(
+                            emoji: "🔗",
+                            symbolTitle: "2. Konnektoren (Connectors)",
+                            descriptionEnglish: "Link sentences smoothly using B1/B2 connectors and two-part conjunctions.",
+                            exampleEnglish: "zunächst, außerdem, sowohl ... als auch, allerdings, da, deshalb, um ... zu"
+                        ),
+                        InterculturalCompetenceLevel(
+                            emoji: "🎯",
+                            symbolTitle: "3. Ratschläge im Konjunktiv II (Polite Advice)",
+                            descriptionEnglish: "Use 'solltest', 'wäre es sinnvoll', and 'ich empfehle dir' to give natural, polite recommendations.",
+                            exampleEnglish: "Zunächst solltest du ... / Außerdem wäre es sinnvoll, ..."
+                        )
+                    ],
+                    speakingQuestions: [
+                        B2SpeakingQAItem(
+                            id: "nov29-qa-1",
+                            questionGerman: "1. Was sollte man vor dem Umzug nach Indien zuerst organisieren?",
+                            answerGerman: "Zunächst sollte man sich rechtzeitig um ein Visum und eine Krankenversicherung kümmern und sich über die Lebenshaltungskosten informieren.",
+                            answerEnglish: "First, one should take care of a visa and health insurance in good time and learn about the cost of living."
+                        ),
+                        B2SpeakingQAItem(
+                            id: "nov29-qa-2",
+                            questionGerman: "2. Welchen Tipp gibst du für die Wohnungssuche?",
+                            answerGerman: "Bei der Wohnungssuche empfehle ich, eine Wohnung in der Nähe des Arbeitsplatzes zu suchen, damit man im Alltag viel Zeit sparen kann.",
+                            answerEnglish: "When looking for an apartment, I recommend finding one close to the workplace so that you can save a lot of time."
+                        ),
+                        B2SpeakingQAItem(
+                            id: "nov29-qa-3",
+                            questionGerman: "3. Wie kann man in einem neuen Land schnell Kontakte knüpfen?",
+                            answerGerman: "Um neue Kontakte zu knüpfen, kann man sich mit Kollegen treffen oder an verschiedenen Freizeitaktivitäten teilnehmen.",
+                            answerEnglish: "To make new contacts, one can meet up with colleagues or participate in various leisure activities."
+                        )
+                    ]
+                ),
+                userTranscriptGerman: "",
+                userTranslationEnglish: "",
+                comprehensionQuestions: [
+                    ListeningQuestion(
+                        id: "nov29-lq-1",
+                        kind: .mainIdea,
+                        prompt: "Warum empfiehlt der Autor / die Autorin, eine Wohnung in der Nähe des Arbeitsplatzes zu suchen?",
+                        sentenceWithBlank: nil,
+                        options: [
+                            "Damit man viel Zeit spart, da der Straßenverkehr oft sehr chaotisch ist",
+                            "Weil es außerhalb der Stadt keine Supermärkte gibt",
+                            "Weil Busse und Züge in Indien sehr teuer sind"
+                        ],
+                        correctAnswer: "Damit man viel Zeit spart, da der Straßenverkehr oft sehr chaotisch ist",
+                        explanation: "In der E-Mail heißt es: „Bei der Wohnungssuche empfehle ich dir, eine Wohnung in der Nähe deines Arbeitsplatzes zu suchen. So kannst du viel Zeit sparen.“"
+                    ),
+                    ListeningQuestion(
+                        id: "nov29-lq-2",
+                        kind: .fillInBlank,
+                        prompt: "Ergänze die feste Nomen-Verb-Verbindung aus der E-Mail („to make new contacts“):",
+                        sentenceWithBlank: "Um neue Kontakte zu ______, kannst du Kollegen treffen oder an Freizeitaktivitäten teilnehmen.",
+                        options: ["knüpfen", "sparen", "kümmern", "informieren"],
+                        correctAnswer: "knüpfen",
+                        explanation: "„Kontakte knüpfen“ ist die feste B1/B2-Verbindung für 'to make contacts / build a network'."
+                    )
+                ]
+            ),
+            readingPassage: ReadingPassage(
+                id: "cn-read-2026-11-29",
+                titleGerman: "Muster-E-Mail: Tipps für das Leben und Arbeiten in Indien (ca. 150 Wörter)",
+                titleEnglish: "Model Email: Tips for Living and Working in India (~150 Words)",
+                level: .b1,
+                format: .article,
+                topic: "Schriftlicher Ausdruck · B1/B2",
+                estimatedMinutes: 4,
+                summaryEnglish: "Tap any German word in the model email below to inspect its grammar, article/plural, verb forms, and example sentence.",
+                paragraphs: [
+                    ReadingParagraph(
+                        id: "nov29-p1",
+                        speaker: "Einleitung",
+                        germanText: "Liebe/r [Name], es freut mich sehr, dass du eine Stelle in Indien gefunden hast. Ich finde es toll, dass du für ein paar Jahre in meinem Heimatland leben und arbeiten möchtest. Gerne gebe ich dir ein paar Tipps.",
+                        englishTranslation: "Dear [Name], I'm very happy that you have found a job in India. I think it's great that you want to live and work in my home country for a few years. I'd be happy to give you some tips."
+                    ),
+                    ReadingParagraph(
+                        id: "nov29-p2",
+                        speaker: "Vorbereitung",
+                        germanText: "Zunächst solltest du dich rechtzeitig um ein Visum und eine Krankenversicherung kümmern. Außerdem wäre es sinnvoll, dich über die Lebenshaltungskosten und die Kultur zu informieren.",
+                        englishTranslation: "First, you should take care of your visa and health insurance in good time. It would also be useful to learn about the cost of living and the culture."
+                    ),
+                    ReadingParagraph(
+                        id: "nov29-p3",
+                        speaker: "Wohnen & Alltag",
+                        germanText: "Bei der Wohnungssuche empfehle ich dir, eine Wohnung in der Nähe deines Arbeitsplatzes zu suchen. So kannst du viel Zeit sparen. Zum Einkaufen gibt es sowohl große Supermärkte als auch kleine Geschäfte. Das Essen in Restaurants ist meistens günstiger als in Deutschland. Allerdings solltest du vorsichtig mit dem Straßenverkehr sein, da er oft sehr chaotisch ist. Öffentliche Verkehrsmittel wie Busse und Züge sind preiswert.",
+                        englishTranslation: "When looking for an apartment, I recommend finding one close to your workplace. This way, you can save a lot of time. For shopping, there are both large supermarkets and small shops. Eating in restaurants is usually cheaper than in Germany. However, you should be careful with the traffic because it is often very chaotic. Public transport such as buses and trains is inexpensive."
+                    ),
+                    ReadingParagraph(
+                        id: "nov29-p4",
+                        speaker: "Beruf & Schluss",
+                        germanText: "Um neue Kontakte zu knüpfen, kannst du Kollegen treffen oder an Freizeitaktivitäten teilnehmen. Am Arbeitsplatz sind Pünktlichkeit, Respekt und Teamarbeit wichtig. Ich hoffe, meine Tipps helfen dir. Wenn du noch Fragen hast, kannst du mich jederzeit fragen. Viele Grüße [Dein Name]",
+                        englishTranslation: "To make new contacts, you can meet colleagues or participate in leisure activities. At work, punctuality, respect and teamwork are important. I hope my tips help you. If you have any questions, you can ask me anytime. Best wishes, [Your Name]"
+                    )
+                ],
+                glossary: [
+                    "rechtzeitig": WordGlossaryEntry(
+                        normalizedKey: "rechtzeitig",
+                        surfaceWord: "rechtzeitig",
+                        lemma: "rechtzeitig",
+                        partOfSpeech: "Adjective / Adverb",
+                        englishMeaning: "in good time, on time, early enough",
+                        article: nil,
+                        pluralForm: nil,
+                        verbForms: nil,
+                        exampleGerman: "Zunächst solltest du dich rechtzeitig um ein Visum kümmern.",
+                        exampleEnglish: "First, you should take care of a visa in good time."
+                    ),
+                    "krankenversicherung": WordGlossaryEntry(
+                        normalizedKey: "krankenversicherung",
+                        surfaceWord: "Krankenversicherung",
+                        lemma: "die Krankenversicherung",
+                        partOfSpeech: "Noun",
+                        englishMeaning: "health insurance",
+                        article: "die",
+                        pluralForm: "die Krankenversicherungen",
+                        verbForms: nil,
+                        exampleGerman: "Für den Aufenthalt im Ausland braucht man eine gute Krankenversicherung.",
+                        exampleEnglish: "For a stay abroad you need good health insurance."
+                    ),
+                    "lebenshaltungskosten": WordGlossaryEntry(
+                        normalizedKey: "lebenshaltungskosten",
+                        surfaceWord: "Lebenshaltungskosten",
+                        lemma: "die Lebenshaltungskosten",
+                        partOfSpeech: "Noun (Plural)",
+                        englishMeaning: "cost of living",
+                        article: "die (Plural)",
+                        pluralForm: "die Lebenshaltungskosten",
+                        verbForms: nil,
+                        exampleGerman: "Es wäre sinnvoll, sich vorab über die Lebenshaltungskosten zu informieren.",
+                        exampleEnglish: "It would be sensible to learn about the cost of living in advance."
+                    ),
+                    "wohnungssuche": WordGlossaryEntry(
+                        normalizedKey: "wohnungssuche",
+                        surfaceWord: "Wohnungssuche",
+                        lemma: "die Wohnungssuche",
+                        partOfSpeech: "Noun",
+                        englishMeaning: "apartment hunting, search for housing",
+                        article: "die",
+                        pluralForm: "no plural",
+                        verbForms: nil,
+                        exampleGerman: "Bei der Wohnungssuche empfehle ich dir ein Zimmer in der Nähe der Arbeit.",
+                        exampleEnglish: "When looking for an apartment, I recommend a place near work."
+                    ),
+                    "straßenverkehr": WordGlossaryEntry(
+                        normalizedKey: "straßenverkehr",
+                        surfaceWord: "Straßenverkehr",
+                        lemma: "der Straßenverkehr",
+                        partOfSpeech: "Noun",
+                        englishMeaning: "road traffic",
+                        article: "der",
+                        pluralForm: "no plural",
+                        verbForms: nil,
+                        exampleGerman: "Allerdings solltest du vorsichtig mit dem Straßenverkehr sein.",
+                        exampleEnglish: "However, you should be careful with the road traffic."
+                    ),
+                    "preiswert": WordGlossaryEntry(
+                        normalizedKey: "preiswert",
+                        surfaceWord: "preiswert",
+                        lemma: "preiswert",
+                        partOfSpeech: "Adjective",
+                        englishMeaning: "inexpensive, good value for money",
+                        article: nil,
+                        pluralForm: nil,
+                        verbForms: nil,
+                        exampleGerman: "Öffentliche Verkehrsmittel wie Busse und Züge sind preiswert.",
+                        exampleEnglish: "Public transport such as buses and trains is inexpensive."
+                    ),
+                    "knüpfen": WordGlossaryEntry(
+                        normalizedKey: "knüpfen",
+                        surfaceWord: "knüpfen",
+                        lemma: "Kontakte knüpfen",
+                        partOfSpeech: "Verb / Collocation",
+                        englishMeaning: "to make contacts, establish connections",
+                        article: nil,
+                        pluralForm: nil,
+                        verbForms: "knüpft · knüpfte · hat geknüpft",
+                        exampleGerman: "Beim Sport kann man leicht neue Kontakte knüpfen.",
+                        exampleEnglish: "Doing sports makes it easy to make new contacts."
+                    ),
+                    "teamarbeit": WordGlossaryEntry(
+                        normalizedKey: "teamarbeit",
+                        surfaceWord: "Teamarbeit",
+                        lemma: "die Teamarbeit",
+                        partOfSpeech: "Noun",
+                        englishMeaning: "teamwork",
+                        article: "die",
+                        pluralForm: "no plural",
+                        verbForms: nil,
+                        exampleGerman: "Am Arbeitsplatz sind Pünktlichkeit, Respekt und Teamarbeit wichtig.",
+                        exampleEnglish: "At the workplace, punctuality, respect, and teamwork are important."
+                    )
+                ],
+                questions: [
+                    ReadingComprehensionQuestion(
+                        id: "nov29-rq1",
+                        prompt: "What does the email say about shopping and eating out in India?",
+                        options: [
+                            "There are both large supermarkets and small shops, and restaurants are usually cheaper than in Germany",
+                            "There are only small markets, and restaurants are much more expensive than in Europe",
+                            "Public transport is expensive, so you need a car for shopping"
+                        ],
+                        correctIndex: 0,
+                        explanation: "Paragraph 3 states: 'Zum Einkaufen gibt es sowohl große Supermärkte als auch kleine Geschäfte. Das Essen in Restaurants ist meistens günstiger als in Deutschland.'"
+                    ),
+                    ReadingComprehensionQuestion(
+                        id: "nov29-rq2",
+                        prompt: "Which three qualities are highlighted as important at the workplace?",
+                        options: [
+                            "Punctuality, respect, and teamwork ('Pünktlichkeit, Respekt und Teamarbeit')",
+                            "Overtime, business travel, and working on weekends",
+                            "Formal dress codes, individual competition, and silence"
+                        ],
+                        correctIndex: 0,
+                        explanation: "Paragraph 4 notes: 'Am Arbeitsplatz sind Pünktlichkeit, Respekt und Teamarbeit wichtig.'"
+                    )
+                ],
+                sourceStatus: .bundledOffline
+            ),
+            quizQuestions: [
+                QuizQuestion(
+                    id: "nov29-quiz-1",
+                    skill: .grammar,
+                    level: .b1,
+                    type: .fillInBlank,
+                    prompt: "Wähle die richtige Präposition für „sich kümmern“:",
+                    contextGerman: "Zunächst solltest du dich rechtzeitig ______ ein Visum und eine Krankenversicherung kümmern.",
+                    options: ["um", "über", "für", "auf"],
+                    correctOption: "um",
+                    optionExplanations: [
+                        "um": "Correct! 'sich kümmern um (+ Akkusativ)' means 'to take care of something'.",
+                        "über": "Incorrect: 'über (+ Akk.)' pairs with 'sich informieren über' or 'sich freuen über', not 'sich kümmern'.",
+                        "für": "Incorrect: 'für' pairs with 'sich interessieren für'.",
+                        "auf": "Incorrect: 'auf' pairs with 'sich vorbereiten auf'."
+                    ],
+                    matchingPairs: [],
+                    scrambledTokens: [],
+                    correctOrderedSentence: "",
+                    generalExplanation: "Memorize the two reflexive pairs from paragraph 2 together: sich kümmern um (+ Akk.) vs. sich informieren über (+ Akk.).",
+                    grammarRuleTag: "Verben mit Präpositionen"
+                ),
+                QuizQuestion(
+                    id: "nov29-quiz-2",
+                    skill: .vocabulary,
+                    level: .b1,
+                    type: .matching,
+                    prompt: "Ordne den wichtigen Wortschatz aus der E-Mail den englischen Bedeutungen zu:",
+                    contextGerman: nil,
+                    options: [],
+                    correctOption: "",
+                    optionExplanations: [:],
+                    matchingPairs: [
+                        MatchingPair(german: "die Lebenshaltungskosten", english: "cost of living"),
+                        MatchingPair(german: "rechtzeitig", english: "in good time"),
+                        MatchingPair(german: "Kontakte knüpfen", english: "to make contacts"),
+                        MatchingPair(german: "preiswert", english: "inexpensive")
+                    ],
+                    scrambledTokens: [],
+                    correctOrderedSentence: "",
+                    generalExplanation: "These four expressions are high-utility B1/B2 vocabulary items for any relocation or advice email.",
+                    grammarRuleTag: "E-Mail Wortschatz (Leben & Arbeiten)"
+                ),
+                QuizQuestion(
+                    id: "nov29-quiz-3",
+                    skill: .grammar,
+                    level: .b2,
+                    type: .multipleChoice,
+                    prompt: "Welcher zweiteilige Konnektor drückt aus, dass es große Supermärkte UND kleine Geschäfte gibt („both … and …“)?",
+                    contextGerman: "Zum Einkaufen gibt es ______ große Supermärkte ______ kleine Geschäfte.",
+                    options: [
+                        "sowohl … als auch",
+                        "entweder … oder",
+                        "weder … noch",
+                        "je … desto"
+                    ],
+                    correctOption: "sowohl … als auch",
+                    optionExplanations: [
+                        "sowohl … als auch": "Correct! 'sowohl A als auch B' means 'both A and B'.",
+                        "entweder … oder": "Incorrect: 'entweder ... oder' means 'either ... or'.",
+                        "weder … noch": "Incorrect: 'weder ... noch' means 'neither ... nor'.",
+                        "je … desto": "Incorrect: 'je ... desto' is used with comparatives ('the more ... the more')."
+                    ],
+                    matchingPairs: [],
+                    scrambledTokens: [],
+                    correctOrderedSentence: "",
+                    generalExplanation: "Using two-part connectors like 'sowohl ... als auch' boosts your B1/B2 writing score significantly.",
+                    grammarRuleTag: "Zweiteilige Konnektoren"
+                ),
+                QuizQuestion(
+                    id: "nov29-quiz-4",
+                    skill: .grammar,
+                    level: .b1,
+                    type: .sentenceOrdering,
+                    prompt: "Bilde den Finalsatz mit „um … zu“ aus der E-Mail:",
+                    contextGerman: "English: To make new contacts, you can meet colleagues.",
+                    options: [],
+                    correctOption: "",
+                    optionExplanations: [:],
+                    matchingPairs: [],
+                    scrambledTokens: ["Um", "neue", "Kontakte", "zu", "knüpfen,", "kannst", "du", "Kollegen", "treffen."],
+                    correctOrderedSentence: "Um neue Kontakte zu knüpfen, kannst du Kollegen treffen.",
+                    generalExplanation: "When a sentence begins with an 'Um ... zu' purpose clause, the main clause immediately follows the comma with the conjugated verb ('kannst') in first position right after the comma.",
+                    grammarRuleTag: "Finalsätze (Um … zu)"
+                )
+            ],
+            vocabularyItems: [
+                VocabularyItem(
+                    id: "nov29-voc-1",
+                    germanTerm: "sich um etwas kümmern",
+                    englishMeaning: "to take care of something",
+                    level: .b1,
+                    topic: .dailyLife,
+                    partOfSpeech: .verb,
+                    article: nil,
+                    pluralForm: nil,
+                    infinitive: "sich kümmern um",
+                    commonVerbForms: "kümmert sich · kümmerte sich · hat sich gekümmert",
+                    grammarNote: "Reflexive verb + um (+ Akkusativ)",
+                    exampleGerman: "Zunächst solltest du dich rechtzeitig um ein Visum und eine Krankenversicherung kümmern.",
+                    exampleEnglish: "First, you should take care of your visa and health insurance in good time.",
+                    phoneticHint: "zikh oom ET-vas KÜM-mern"
+                ),
+                VocabularyItem(
+                    id: "nov29-voc-2",
+                    germanTerm: "rechtzeitig",
+                    englishMeaning: "in good time, on time",
+                    level: .b1,
+                    topic: .work,
+                    partOfSpeech: .adjective,
+                    article: nil,
+                    pluralForm: nil,
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "Used as adjective or adverb for doing something before a deadline",
+                    exampleGerman: "Bitte bewirb dich rechtzeitig um das Visum.",
+                    exampleEnglish: "Please apply for the visa in good time.",
+                    phoneticHint: "REKHT-tsai-tikh"
+                ),
+                VocabularyItem(
+                    id: "nov29-voc-3",
+                    germanTerm: "die Krankenversicherung",
+                    englishMeaning: "health insurance",
+                    level: .b1,
+                    topic: .health,
+                    partOfSpeech: .noun,
+                    article: "die",
+                    pluralForm: "die Krankenversicherungen",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "eine Krankenversicherung abschließen (to take out health insurance)",
+                    exampleGerman: "Vor der Abreise solltest du eine internationale Krankenversicherung abschließen.",
+                    exampleEnglish: "Before departure you should take out international health insurance.",
+                    phoneticHint: "KRAN-ken-fer-zi-khe-roong"
+                ),
+                VocabularyItem(
+                    id: "nov29-voc-4",
+                    germanTerm: "die Lebenshaltungskosten",
+                    englishMeaning: "cost of living",
+                    level: .b2,
+                    topic: .dailyLife,
+                    partOfSpeech: .noun,
+                    article: "die (Plural)",
+                    pluralForm: "die Lebenshaltungskosten",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "Used in plural; sich über die Lebenshaltungskosten informieren",
+                    exampleGerman: "Außerdem wäre es sinnvoll, dich über die Lebenshaltungskosten und die Kultur zu informieren.",
+                    exampleEnglish: "It would also be useful to learn about the cost of living and the culture.",
+                    phoneticHint: "LAY-bens-hal-toongs-kos-ten"
+                ),
+                VocabularyItem(
+                    id: "nov29-voc-5",
+                    germanTerm: "die Wohnungssuche",
+                    englishMeaning: "apartment hunting, search for housing",
+                    level: .b1,
+                    topic: .dailyLife,
+                    partOfSpeech: .noun,
+                    article: "die",
+                    pluralForm: "no plural",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "bei der Wohnungssuche (when looking for an apartment)",
+                    exampleGerman: "Bei der Wohnungssuche empfehle ich dir, eine Wohnung in der Nähe deines Arbeitsplatzes zu suchen.",
+                    exampleEnglish: "When looking for an apartment, I recommend finding one close to your workplace.",
+                    phoneticHint: "VOH-noongs-zoo-kheh"
+                ),
+                VocabularyItem(
+                    id: "nov29-voc-6",
+                    germanTerm: "in der Nähe",
+                    englishMeaning: "nearby, close to (+ Genitiv or von + Dativ)",
+                    level: .b1,
+                    topic: .dailyLife,
+                    partOfSpeech: .phrase,
+                    article: nil,
+                    pluralForm: nil,
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "in der Nähe deines Arbeitsplatzes / in der Nähe vom Bahnhof",
+                    exampleGerman: "Eine Wohnung in der Nähe deines Arbeitsplatzes spart jeden Tag viel Zeit.",
+                    exampleEnglish: "An apartment close to your workplace saves a lot of time every day.",
+                    phoneticHint: "in der NAY-eh"
+                ),
+                VocabularyItem(
+                    id: "nov29-voc-7",
+                    germanTerm: "vorsichtig sein",
+                    englishMeaning: "to be careful",
+                    level: .b1,
+                    topic: .travel,
+                    partOfSpeech: .phrase,
+                    article: nil,
+                    pluralForm: nil,
+                    infinitive: "vorsichtig sein",
+                    commonVerbForms: "ist vorsichtig · war vorsichtig · ist vorsichtig gewesen",
+                    grammarNote: "vorsichtig sein mit (+ Dativ)",
+                    exampleGerman: "Allerdings solltest du vorsichtig mit dem Straßenverkehr sein, da er oft sehr chaotisch ist.",
+                    exampleEnglish: "However, you should be careful with the traffic because it is often very chaotic.",
+                    phoneticHint: "FOR-zikh-tikh zain"
+                ),
+                VocabularyItem(
+                    id: "nov29-voc-8",
+                    germanTerm: "der Straßenverkehr",
+                    englishMeaning: "road traffic",
+                    level: .b1,
+                    topic: .travel,
+                    partOfSpeech: .noun,
+                    article: "der",
+                    pluralForm: "no plural",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "im Straßenverkehr aufpassen",
+                    exampleGerman: "Der Straßenverkehr in großen Städten ist am Anfang oft ungewohnt.",
+                    exampleEnglish: "Road traffic in large cities is often unfamiliar at first.",
+                    phoneticHint: "SHTRAH-sen-fer-kehr"
+                ),
+                VocabularyItem(
+                    id: "nov29-voc-9",
+                    germanTerm: "preiswert",
+                    englishMeaning: "inexpensive, reasonably priced",
+                    level: .b1,
+                    topic: .dailyLife,
+                    partOfSpeech: .adjective,
+                    article: nil,
+                    pluralForm: nil,
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "Synonyms: günstig, bezahlbar",
+                    exampleGerman: "Öffentliche Verkehrsmittel wie Busse und Züge sind preiswert.",
+                    exampleEnglish: "Public transport such as buses and trains is inexpensive.",
+                    phoneticHint: "PRAIS-vehrt"
+                ),
+                VocabularyItem(
+                    id: "nov29-voc-10",
+                    germanTerm: "Kontakte knüpfen",
+                    englishMeaning: "to make contacts, build connections",
+                    level: .b2,
+                    topic: .relationships,
+                    partOfSpeech: .phrase,
+                    article: nil,
+                    pluralForm: nil,
+                    infinitive: "Kontakte knüpfen",
+                    commonVerbForms: "knüpft Kontakte · knüpfte Kontakte · hat Kontakte geknüpft",
+                    grammarNote: "B2 Nomen-Verb-Verbindung: neue Kontakte knüpfen",
+                    exampleGerman: "Um neue Kontakte zu knüpfen, kannst du Kollegen treffen oder an Freizeitaktivitäten teilnehmen.",
+                    exampleEnglish: "To make new contacts, you can meet colleagues or participate in leisure activities.",
+                    phoneticHint: "kon-TAK-teh KNÜP-fen"
+                ),
+                VocabularyItem(
+                    id: "nov29-voc-11",
+                    germanTerm: "die Freizeitaktivitäten",
+                    englishMeaning: "leisure activities",
+                    level: .b1,
+                    topic: .relationships,
+                    partOfSpeech: .noun,
+                    article: "die (Plural)",
+                    pluralForm: "die Freizeitaktivitäten",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "an Freizeitaktivitäten teilnehmen (+ Dativ)",
+                    exampleGerman: "Über gemeinsame Freizeitaktivitäten lernt man schnell neue Freunde kennen.",
+                    exampleEnglish: "Through shared leisure activities you quickly meet new friends.",
+                    phoneticHint: "FRAI-tsait-ak-ti-vi-tay-ten"
+                ),
+                VocabularyItem(
+                    id: "nov29-voc-12",
+                    germanTerm: "die Teamarbeit",
+                    englishMeaning: "teamwork",
+                    level: .b1,
+                    topic: .work,
+                    partOfSpeech: .noun,
+                    article: "die",
+                    pluralForm: "no plural",
+                    infinitive: nil,
+                    commonVerbForms: nil,
+                    grammarNote: "Pünktlichkeit, Respekt und Teamarbeit",
+                    exampleGerman: "Am Arbeitsplatz sind Pünktlichkeit, Respekt und Teamarbeit wichtig.",
+                    exampleEnglish: "At work, punctuality, respect, and teamwork are important.",
+                    phoneticHint: "TEEM-ar-bait"
+                )
+            ]
         )
     ]
 

@@ -284,13 +284,21 @@ struct ClassNoteDateDetailView: View {
             .padding(.vertical, 10)
             .background(Color(.secondarySystemGroupedBackground))
 
-            // Professional Studio MP3 Console Dock (Visible on Listening & Notes tabs so you can listen while taking notes or reading parallel transcript)
-            if (selectedTopic == .listening || selectedTopic == .notes) && !session.listeningSection.audioFileName.isEmpty {
-                professionalStudioMP3PlayerCard
-                    .padding(.horizontal, 12)
-                    .padding(.top, 8)
-                    .padding(.bottom, 4)
-                    .background(Color(.systemGroupedBackground))
+            // Professional Studio MP3 Console Dock (or On-Device German Voice Player when no MP3 file is attached)
+            if selectedTopic == .listening || selectedTopic == .notes {
+                if !session.listeningSection.audioFileName.isEmpty {
+                    professionalStudioMP3PlayerCard
+                        .padding(.horizontal, 12)
+                        .padding(.top, 8)
+                        .padding(.bottom, 4)
+                        .background(Color(.systemGroupedBackground))
+                } else {
+                    onDeviceVoiceConsoleCard
+                        .padding(.horizontal, 12)
+                        .padding(.top, 8)
+                        .padding(.bottom, 4)
+                        .background(Color(.systemGroupedBackground))
+                }
             }
 
             if let toast = copiedStatusToast {
@@ -585,6 +593,111 @@ struct ClassNoteDateDetailView: View {
                 )
         )
         .shadow(color: Color.black.opacity(0.15), radius: 8, x: 0, y: 4)
+    }
+
+    // MARK: - On-Device Voice Console (For Text/Email Class Notes like 29 Nov 2026)
+
+    private var onDeviceVoiceConsoleCard: some View {
+        let listening = session.listeningSection
+        let isSpeakingThis = speechService.isSpeaking && speechService.currentSpokenID == session.id
+        let fullGermanText = listening.parallelTranscript
+            .flatMap(\.germanParagraphs)
+            .joined(separator: " ")
+
+        return VStack(spacing: 10) {
+            HStack(spacing: 12) {
+                ZStack {
+                    RoundedRectangle(cornerRadius: 12, style: .continuous)
+                        .fill(
+                            LinearGradient(
+                                colors: [
+                                    Color(red: 0.16, green: 0.52, blue: 0.48),
+                                    Color(red: 0.25, green: 0.38, blue: 0.68)
+                                ],
+                                startPoint: .topLeading,
+                                endPoint: .bottomTrailing
+                            )
+                        )
+                        .frame(width: 40, height: 40)
+
+                    Image(systemName: isSpeakingThis ? "waveform" : "envelope.open.fill")
+                        .font(.subheadline.bold())
+                        .foregroundStyle(.white)
+                }
+
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(listening.title)
+                        .font(.subheadline.weight(.bold))
+                        .foregroundStyle(.white)
+                        .lineLimit(1)
+                    Text("On-Device German Voice (`de-DE`) · Parallel Text Below")
+                        .font(.caption2)
+                        .foregroundStyle(.white.opacity(0.78))
+                }
+
+                Spacer()
+
+                Button {
+                    if isSpeakingThis {
+                        speechService.stop()
+                    } else {
+                        speechService.speakGerman(fullGermanText, id: session.id)
+                    }
+                } label: {
+                    HStack(spacing: 6) {
+                        Image(systemName: isSpeakingThis ? "stop.fill" : "play.fill")
+                            .font(.caption.bold())
+                        Text(isSpeakingThis ? "Stop" : "Listen Aloud")
+                            .font(.caption.weight(.heavy))
+                            .lineLimit(1)
+                            .fixedSize(horizontal: true, vertical: false)
+                    }
+                    .foregroundStyle(Color(red: 0.08, green: 0.16, blue: 0.24))
+                    .padding(.horizontal, 14)
+                    .padding(.vertical, 9)
+                    .background(Color(red: 0.42, green: 0.94, blue: 0.82))
+                    .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                    .contentShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                }
+                .buttonStyle(.plain)
+            }
+
+            HStack(spacing: 6) {
+                ForEach(speechService.availableSpeeds, id: \.self) { speed in
+                    let isSelectedSpeed = speechService.playbackSpeedMultiplier == speed
+                    Button {
+                        speechService.updateLivePlaybackSpeed(speed)
+                    } label: {
+                        Text(String(format: "%.2g×", speed))
+                            .font(.caption.weight(.bold))
+                            .lineLimit(1)
+                            .foregroundStyle(isSelectedSpeed ? Color(red: 0.08, green: 0.16, blue: 0.24) : .white.opacity(0.88))
+                            .frame(maxWidth: .infinity)
+                            .frame(height: 28)
+                            .background(
+                                RoundedRectangle(cornerRadius: 8, style: .continuous)
+                                    .fill(isSelectedSpeed ? Color(red: 0.42, green: 0.94, blue: 0.82) : Color.white.opacity(0.12))
+                            )
+                            .contentShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+        }
+        .padding(14)
+        .background(
+            RoundedRectangle(cornerRadius: 18, style: .continuous)
+                .fill(
+                    LinearGradient(
+                        colors: [
+                            Color(red: 0.09, green: 0.17, blue: 0.26),
+                            Color(red: 0.12, green: 0.25, blue: 0.34)
+                        ],
+                        startPoint: .topLeading,
+                        endPoint: .bottomTrailing
+                    )
+                )
+        )
     }
 
     // MARK: - 1. LISTENING TOPIC (Parallel Transcript + Study Notes + Listening Check)
